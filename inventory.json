@@ -44,7 +44,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Appears to be an internal/custom application - no public CVE source likely applies. Confirm before relying on scan results.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-03T22:54:31.615Z"
+        "lastScanned": "2026-12-04T12:07:16.432Z"
       }
     },
     {
@@ -188,7 +188,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:54:45.001Z"
+        "lastScanned": "2026-12-04T12:07:30.150Z"
       }
     },
     {
@@ -426,7 +426,7 @@
         "scanNeedsMapping": true,
         "scanNote": "No confirmed version for this APIM instance - structured scan skipped pending manual version entry. See needsReview in inventory.json.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-03T22:54:45.301Z"
+        "lastScanned": "2026-12-04T12:07:30.625Z"
       }
     },
     {
@@ -609,7 +609,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Version 2.15 in inventory.json is flagged as a likely source-data copy/paste error (shares OpenShift's reference text) - verify against Confluence before trusting scan results.",
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:54:51.982Z"
+        "lastScanned": "2026-12-04T12:07:37.459Z"
       }
     },
     {
@@ -783,6 +783,45 @@
             }
           },
           {
+            "id": "CVE-2026-144304",
+            "source": "redhat",
+            "description": "certifi: Certifi: Removal of emSign root cerificate",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-03T17:53:05Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-143400",
+            "source": "redhat",
+            "description": "kernel: kernel: Privilege escalation via unchecked RX buffer length in virtio_net",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-03T09:22:40Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00364,
+              "percentile": 0.32335
+            }
+          },
+          {
+            "id": "CVE-2026-143393",
+            "source": "redhat",
+            "description": "kernel: kernel: Denial of service via use-after-free in XFRM state migration",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-03T09:22:35Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00198,
+              "percentile": 0.09957
+            }
+          },
+          {
             "id": "CVE-2026-42010",
             "source": "nvd",
             "description": "A flaw was found in gnutls. Servers configured with RSA-PSK (Rivest–Shamir–Adleman – Pre-Shared Key) wrongfully matched usernames containing a NUL character with truncated usernames. A remote attacker could exploit this by sending a specially crafted username, leading to an authentication bypass. This vulnerability allows an attacker to gain unauthorized access by circumventing the authentication process.",
@@ -793,45 +832,6 @@
             "epss": {
               "epssScore": 0.0105,
               "percentile": 0.65349
-            }
-          },
-          {
-            "id": "CVE-2026-13595",
-            "source": "nvd",
-            "description": "A flaw was found in the libblkid library of util-linux. During nested partition probing, the BSD, Minix, Solaris x86, and UnixWare partition probers cache a raw pointer to a parent partition entry in a dynamically allocated array. When subsequent partition additions cause the array to be reallocated, this pointer becomes stale, leading to a heap use-after-free read. An attacker who can present a crafted block device image (for example, via USB insertion or a loop-mounted disk image) can trigger this flaw without user interaction, as libblkid is invoked automatically by udev/udisks as root on block-device hot-plug events. This could lead to limited information disclosure or denial of service.",
-            "cvssScore": 6.8,
-            "cvssSeverity": "MEDIUM",
-            "published": "2026-06-29T09:16:28.303",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00156,
-              "percentile": 0.04922
-            }
-          },
-          {
-            "id": "CVE-2024-9676",
-            "source": "nvd",
-            "description": "A vulnerability was found in Podman, Buildah, and CRI-O. A symlink traversal vulnerability in the containers/storage library can cause Podman, Buildah, and CRI-O to hang and result in a denial of service via OOM kill when running a malicious image using an automatically assigned user namespace (`--userns=auto` in Podman and Buildah). The containers/storage library will read /etc/passwd inside the container, but does not properly validate if that file is a symlink, which can be used to cause the library to read an arbitrary file on the host.",
-            "cvssScore": 6.5,
-            "cvssSeverity": "MEDIUM",
-            "published": "2024-10-15T16:15:06.933",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.01295,
-              "percentile": 0.71301
-            }
-          },
-          {
-            "id": "CVE-2026-39979",
-            "source": "nvd",
-            "description": "jq is a command-line JSON processor. In commits before 2f09060afab23fe9390cce7cb860b10416e1bf5f, the jv_parse_sized() API in libjq accepts a counted buffer with an explicit length parameter, but its error-handling path formats the input buffer using %s in jv_string_fmt(), which reads until a NUL terminator is found rather than respecting the caller-supplied length. This means that when malformed JSON is passed in a non-NUL-terminated buffer, the error construction logic performs an out-of-bounds read past the end of the buffer. The vulnerability is reachable by any libjq consumer calling jv_parse_sized() with untrusted input, and depending on memory layout, can result in memory disclosure or process termination. The issue has been patched in commit 2f09060afab23fe9390cce7cb860b10416e1bf5f.",
-            "cvssScore": 6.5,
-            "cvssSeverity": "MEDIUM",
-            "published": "2026-04-13T23:16:27.823",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00595,
-              "percentile": 0.49893
             }
           }
         ],
@@ -844,7 +844,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:54:58.973Z"
+        "lastScanned": "2026-12-04T12:07:44.740Z"
       }
     },
     {
@@ -987,7 +987,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:05.590Z"
+        "lastScanned": "2026-12-04T12:07:51.500Z"
       }
     },
     {
@@ -1138,7 +1138,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:12.197Z"
+        "lastScanned": "2026-12-04T12:07:58.281Z"
       }
     },
     {
@@ -1285,7 +1285,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:18.832Z"
+        "lastScanned": "2026-12-04T12:08:05.104Z"
       }
     },
     {
@@ -1428,6 +1428,20 @@
             }
           },
           {
+            "id": "CVE-2026-139997",
+            "source": "redhat",
+            "description": "react-router: react-router: Open redirect vulnerability via unvalidated redirect destinations",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-11-30T21:07:21Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00975,
+              "percentile": 0.6322
+            }
+          },
+          {
             "id": "CVE-2026-139994",
             "source": "redhat",
             "description": "react-router: react-router: Cross-site scripting via improper escaping of redirect destinations",
@@ -1510,20 +1524,6 @@
               "epssScore": 0.00382,
               "percentile": 0.34449
             }
-          },
-          {
-            "id": "CVE-2026-133537",
-            "source": "redhat",
-            "description": "org.keycloak:keycloak-services: org.keycloak:keycloak-common: UMA URI suffix matching authorization bypass",
-            "severity": "moderate",
-            "cvssScore": 5,
-            "cvssSeverity": "MODERATE",
-            "published": "2026-11-20T02:43:51Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.0034,
-              "percentile": 0.29507
-            }
           }
         ],
         "sourcesAttempted": [
@@ -1535,7 +1535,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:25.746Z"
+        "lastScanned": "2026-12-04T12:08:12.168Z"
       }
     },
     {
@@ -1786,7 +1786,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:32.446Z"
+        "lastScanned": "2026-12-04T12:08:18.953Z"
       }
     },
     {
@@ -1908,7 +1908,7 @@
         "scanNeedsMapping": true,
         "scanNote": "FME/Safe Software rarely appears in NVD - may need vendor security bulletins instead",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-03T22:55:39.255Z"
+        "lastScanned": "2026-12-04T12:08:25.631Z"
       }
     },
     {
@@ -1956,7 +1956,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-03T22:55:45.859Z"
+        "lastScanned": "2026-12-04T12:08:32.277Z"
       }
     },
     {
@@ -2107,20 +2107,6 @@
             }
           },
           {
-            "id": "CVE-2026-134813",
-            "source": "redhat",
-            "description": "websocket-driver: permessage-deflate: websocket-extensions: websocket-driver: Denial of Service via decompression bomb",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-11-22T21:22:17Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00982,
-              "percentile": 0.63429
-            }
-          },
-          {
             "id": "CVE-2026-142457",
             "source": "redhat",
             "description": "io.netty/netty-codec-http: Netty: Unbounded per-connection queue growth in WebSocketServerExtensionHandler leads to denial of service",
@@ -2200,6 +2186,20 @@
             "published": "2026-12-02T16:49:48Z",
             "knownExploited": false,
             "epss": null
+          },
+          {
+            "id": "CVE-2026-142446",
+            "source": "redhat",
+            "description": "io.netty/netty-handler: Netty: SNI routing bypass to default SslContext via leading zero-length TLS handshake record",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-02T16:49:40Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00479,
+              "percentile": 0.43062
+            }
           }
         ],
         "sourcesAttempted": [
@@ -2211,7 +2211,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:55:52.888Z"
+        "lastScanned": "2026-12-04T12:08:39.418Z"
       }
     },
     {
@@ -2418,7 +2418,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:56:00.326Z"
+        "lastScanned": "2026-12-04T12:08:46.739Z"
       }
     },
     {
@@ -2659,7 +2659,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:56:07.599Z"
+        "lastScanned": "2026-12-04T12:08:54.012Z"
       },
       "reviewNote": null
     },
@@ -2689,7 +2689,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-03T22:56:07.600Z"
+        "lastScanned": "2026-12-04T12:08:54.012Z"
       }
     }
   ],
@@ -2698,7 +2698,7 @@
     "extractedAt": "2026-08-04",
     "extractionMethod": "manual-reconstruction-from-jumbled-pdf-text",
     "itemsNeedingReview": 5,
-    "lastFullScan": "2026-12-03T22:56:07.600Z",
+    "lastFullScan": "2026-12-04T12:08:54.012Z",
     "lastVersionReconciliation": "2026-08-04",
     "reconciliationNote": "Versions reconciled against source PDF (IMS-Software End of Life Tracker-140526-011406.pdf) using pdfplumber table extraction, replacing the earlier jumbled-text reconstruction. EOL dates cross-checked against the PDF's task-list table on 2026-08-04: corrected NeoDPS (2025-11-02 -> 2025-11-01) and Elasticsearch (2026-04-08 -> 2026-04-30)."
   }
