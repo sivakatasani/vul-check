@@ -44,7 +44,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Appears to be an internal/custom application - no public CVE source likely applies. Confirm before relying on scan results.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-05T05:17:21.668Z"
+        "lastScanned": "2026-12-06T04:55:02.575Z"
       }
     },
     {
@@ -188,7 +188,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:17:39.268Z"
+        "lastScanned": "2026-12-06T04:55:16.046Z"
       }
     },
     {
@@ -426,7 +426,7 @@
         "scanNeedsMapping": true,
         "scanNote": "No confirmed version for this APIM instance - structured scan skipped pending manual version entry. See needsReview in inventory.json.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-05T05:17:42.611Z"
+        "lastScanned": "2026-12-06T04:55:16.428Z"
       }
     },
     {
@@ -609,7 +609,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Version 2.15 in inventory.json is flagged as a likely source-data copy/paste error (shares OpenShift's reference text) - verify against Confluence before trusting scan results.",
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:17:52.877Z"
+        "lastScanned": "2026-12-06T04:55:23.469Z"
       }
     },
     {
@@ -783,50 +783,48 @@
             }
           },
           {
-            "id": "CVE-2026-119101",
+            "id": "CVE-2026-139849",
             "source": "redhat",
-            "description": "",
+            "description": "undici: undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-04T11:30:00Z",
+            "published": "2026-12-05T09:54:39Z",
             "knownExploited": false,
             "epss": null
           },
           {
-            "id": "CVE-2026-119614",
+            "id": "CVE-2026-138000",
             "source": "redhat",
-            "description": "criu: criu: external mount key delimiter injection allows host path bind-mount on restore",
+            "description": "undici: undici: Denial of Service via unhandled exception during request retry handling",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-04T11:30:00Z",
+            "published": "2026-12-05T09:51:41Z",
             "knownExploited": false,
             "epss": null
           },
           {
-            "id": "CVE-2026-92728",
+            "id": "CVE-2026-143465",
             "source": "redhat",
-            "description": "grub2: Heap out-of-bounds write in grub2 DNS response parsing due to reparse accumulation in recv_hook",
+            "description": "kernel: kernel: memory corruption via insufficient SCP reserved memory allocation",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-04T00:00:00Z",
+            "published": "2026-12-05T01:41:44Z",
             "knownExploited": false,
             "epss": null
           },
           {
-            "id": "CVE-2026-42010",
-            "source": "nvd",
-            "description": "A flaw was found in gnutls. Servers configured with RSA-PSK (Rivest–Shamir–Adleman – Pre-Shared Key) wrongfully matched usernames containing a NUL character with truncated usernames. A remote attacker could exploit this by sending a specially crafted username, leading to an authentication bypass. This vulnerability allows an attacker to gain unauthorized access by circumventing the authentication process.",
-            "cvssScore": 7.1,
-            "cvssSeverity": "HIGH",
-            "published": "2026-05-07T12:16:17.977",
+            "id": "CVE-2026-143450",
+            "source": "redhat",
+            "description": "kernel: kernel: ath12k: Memory corruption via missing array bounds check",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-05T01:41:30Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.01091,
-              "percentile": 0.66543
-            }
+            "epss": null
           }
         ],
         "sourcesAttempted": [
@@ -838,7 +836,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:00.450Z"
+        "lastScanned": "2026-12-06T04:55:30.402Z"
       }
     },
     {
@@ -981,7 +979,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:07.511Z"
+        "lastScanned": "2026-12-06T04:55:37.307Z"
       }
     },
     {
@@ -1132,7 +1130,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:14.635Z"
+        "lastScanned": "2026-12-06T04:55:43.898Z"
       }
     },
     {
@@ -1279,7 +1277,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:21.837Z"
+        "lastScanned": "2026-12-06T04:55:50.715Z"
       }
     },
     {
@@ -1523,7 +1521,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:29.384Z"
+        "lastScanned": "2026-12-06T04:55:57.505Z"
       }
     },
     {
@@ -1774,7 +1772,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:18:36.234Z"
+        "lastScanned": "2026-12-06T04:56:04.098Z"
       }
     },
     {
@@ -1896,7 +1894,7 @@
         "scanNeedsMapping": true,
         "scanNote": "FME/Safe Software rarely appears in NVD - may need vendor security bulletins instead",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-05T05:18:43.254Z"
+        "lastScanned": "2026-12-06T04:56:10.824Z"
       }
     },
     {
@@ -1944,7 +1942,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-05T05:19:09.622Z"
+        "lastScanned": "2026-12-06T04:56:17.403Z"
       }
     },
     {
@@ -1982,6 +1980,28 @@
         "highestCvssScore": 7.5,
         "hasKnownExploited": false,
         "findings": [
+          {
+            "id": "CVE-2026-139849",
+            "source": "redhat",
+            "description": "undici: undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-05T09:54:39Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-138000",
+            "source": "redhat",
+            "description": "undici: undici: Denial of Service via unhandled exception during request retry handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-05T09:51:41Z",
+            "knownExploited": false,
+            "epss": null
+          },
           {
             "id": "CVE-2026-142456",
             "source": "redhat",
@@ -2081,20 +2101,6 @@
             }
           },
           {
-            "id": "CVE-2026-137199",
-            "source": "redhat",
-            "description": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-11-30T20:39:53Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.01091,
-              "percentile": 0.66528
-            }
-          },
-          {
             "id": "CVE-2026-142457",
             "source": "redhat",
             "description": "io.netty/netty-codec-http: Netty: Unbounded per-connection queue growth in WebSocketServerExtensionHandler leads to denial of service",
@@ -2174,20 +2180,6 @@
             "published": "2026-12-02T16:49:48Z",
             "knownExploited": false,
             "epss": null
-          },
-          {
-            "id": "CVE-2026-142446",
-            "source": "redhat",
-            "description": "io.netty/netty-handler: Netty: SNI routing bypass to default SslContext via leading zero-length TLS handshake record",
-            "severity": "moderate",
-            "cvssScore": 5,
-            "cvssSeverity": "MODERATE",
-            "published": "2026-12-02T16:49:40Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00479,
-              "percentile": 0.43031
-            }
           }
         ],
         "sourcesAttempted": [
@@ -2199,7 +2191,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:19:16.825Z"
+        "lastScanned": "2026-12-06T04:56:24.764Z"
       }
     },
     {
@@ -2406,7 +2398,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:19:24.485Z"
+        "lastScanned": "2026-12-06T04:56:31.869Z"
       }
     },
     {
@@ -2647,7 +2639,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:19:32.574Z"
+        "lastScanned": "2026-12-06T04:56:38.839Z"
       },
       "reviewNote": null
     },
@@ -2677,7 +2669,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-05T05:19:32.574Z"
+        "lastScanned": "2026-12-06T04:56:38.840Z"
       }
     }
   ],
@@ -2686,7 +2678,7 @@
     "extractedAt": "2026-08-04",
     "extractionMethod": "manual-reconstruction-from-jumbled-pdf-text",
     "itemsNeedingReview": 5,
-    "lastFullScan": "2026-12-05T05:19:32.574Z",
+    "lastFullScan": "2026-12-06T04:56:38.840Z",
     "lastVersionReconciliation": "2026-08-04",
     "reconciliationNote": "Versions reconciled against source PDF (IMS-Software End of Life Tracker-140526-011406.pdf) using pdfplumber table extraction, replacing the earlier jumbled-text reconstruction. EOL dates cross-checked against the PDF's task-list table on 2026-08-04: corrected NeoDPS (2025-11-02 -> 2025-11-01) and Elasticsearch (2026-04-08 -> 2026-04-30)."
   }
