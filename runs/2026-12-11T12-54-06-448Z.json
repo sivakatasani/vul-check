@@ -1,0 +1,3014 @@
+{
+  "software": [
+    {
+      "id": "neodps",
+      "name": "NeoDPS",
+      "eolDate": "2025-11-09",
+      "reference": "",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "ausdps-v2024.11.2"
+        },
+        {
+          "env": "ST",
+          "version": "ausdps-v2024.11.2"
+        },
+        {
+          "env": "SIT2",
+          "version": "audps_bom_v2024.08.0"
+        },
+        {
+          "env": "SIT3",
+          "version": "audps_bom_v2024.08.0"
+        },
+        {
+          "env": "PROD",
+          "version": "audps_bom_v2024.08.0"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "reviewNote": "Confirmed from source PDF: DEV/ST run a newer BOM (2024.11.2) than SIT2/SIT3/PROD (2024.08.0) - this is real, not ambiguous",
+      "scan": {
+        "vulnerabilityStatus": "clear",
+        "vulnerabilityCount": 0,
+        "highestCvssScore": null,
+        "hasKnownExploited": false,
+        "findings": [],
+        "sourcesAttempted": [
+          "websearch:skipped",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": true,
+        "scanNote": "Appears to be an internal/custom application - no public CVE source likely applies. Confirm before relying on scan results.",
+        "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
+        "lastScanned": "2026-12-11T12:52:25.647Z"
+      }
+    },
+    {
+      "id": "postgresql-apim",
+      "name": "PostgreSQL Cluster - APIM",
+      "eolDate": "2025-11-15",
+      "reference": "PostgreSQL: Versioning Policy",
+      "environments": [
+        {
+          "env": "NPU",
+          "version": "12"
+        },
+        {
+          "env": "NPM",
+          "version": "13"
+        },
+        {
+          "env": "PROD",
+          "version": "13"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 20,
+        "highestCvssScore": 10,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2002-1399",
+            "source": "nvd",
+            "description": "Unknown vulnerability in cash_out and possibly other functions in PostgreSQL 7.2.1 and earlier, and possibly later versions before 7.2.3, with unknown impact, based on an invalid integer input which is processed as a different data type, as demonstrated using cash_out(2).",
+            "cvssScore": 10,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01791,
+              "percentile": 0.79365
+            }
+          },
+          {
+            "id": "CVE-2002-0802",
+            "source": "nvd",
+            "description": "The multibyte support in PostgreSQL 6.5.x with SQL_ASCII encoding consumes an extra character when processing a character that cannot be converted, which could remove an escape character from the query and make the application subject to SQL injection attacks.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-08-12T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01085,
+              "percentile": 0.66732
+            }
+          },
+          {
+            "id": "CVE-2002-1657",
+            "source": "nvd",
+            "description": "PostgreSQL uses the username for a salt when generating passwords, which makes it easier for remote attackers to guess passwords via a brute force attack.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-12-31T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01272,
+              "percentile": 0.71165
+            }
+          },
+          {
+            "id": "CVE-2002-1397",
+            "source": "nvd",
+            "description": "Vulnerability in the cash_words() function for PostgreSQL 7.2 and earlier allows local users to cause a denial of service and possibly execute arbitrary code via a large negative argument, possibly triggering an integer signedness error or buffer overflow.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02754,
+              "percentile": 0.86861
+            }
+          },
+          {
+            "id": "CVE-2002-1400",
+            "source": "nvd",
+            "description": "Heap-based buffer overflow in the repeat() function for PostgreSQL before 7.2.2 allows attackers to execute arbitrary code by causing repeat() to generate a large string.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03937,
+              "percentile": 0.90814
+            }
+          },
+          {
+            "id": "CVE-2003-0901",
+            "source": "nvd",
+            "description": "Buffer overflow in to_ascii for PostgreSQL 7.2.x, and 7.3.x before 7.3.4, allows remote attackers to execute arbitrary code.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-11-03T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04754,
+              "percentile": 0.92221
+            }
+          },
+          {
+            "id": "CVE-2005-0245",
+            "source": "nvd",
+            "description": "Buffer overflow in gram.y for PostgreSQL 8.0.0 and earlier may allow attackers to execute arbitrary code via a large number of arguments to a refcursor function (gram.y), which leads to a heap-based buffer overflow, a different vulnerability than CVE-2005-0247.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-02-01T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.14473,
+              "percentile": 0.96775
+            }
+          },
+          {
+            "id": "CVE-2005-1409",
+            "source": "nvd",
+            "description": "PostgreSQL 7.3.x through 8.0.x gives public EXECUTE access to certain character conversion functions, which allows unprivileged users to call those functions with malicious values, with unknown impact, aka the \"Character conversion vulnerability.\"",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-05-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02045,
+              "percentile": 0.82058
+            }
+          },
+          {
+            "id": "CVE-2002-1642",
+            "source": "nvd",
+            "description": "PostgreSQL 7.2.1 and 7.2.2 allows local users to delete transaction log (pg_clog) data and cause a denial of service (data loss) via the VACUUM command.",
+            "cvssScore": 7.2,
+            "cvssSeverity": "HIGH",
+            "published": "2002-10-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00435,
+              "percentile": 0.39545
+            }
+          },
+          {
+            "id": "CVE-2002-1401",
+            "source": "nvd",
+            "description": "Buffer overflows in (1) circle_poly, (2) path_encode and (3) path_add (also incorrectly identified as path_addr) for PostgreSQL 7.2.3 and earlier allow attackers to cause a denial of service and possibly execute arbitrary code, possibly as a result of an integer overflow.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02192,
+              "percentile": 0.83263
+            }
+          },
+          {
+            "id": "CVE-2005-0244",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.0 and earlier allows local users to bypass the EXECUTE permission check for functions by using the CREATE AGGREGATE command.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01968,
+              "percentile": 0.81332
+            }
+          },
+          {
+            "id": "CVE-2005-0247",
+            "source": "nvd",
+            "description": "Multiple buffer overflows in gram.y for PostgreSQL 8.0.1 and earlier may allow attackers to execute arbitrary code via (1) a large number of variables in a SQL statement being handled by the read_sql_construct function, (2) a large number of INTO variables in a SELECT statement being handled by the make_select_stmt function, (3) a large number of arbitrary variables in a SELECT statement being handled by the make_select_stmt function, and (4) a large number of INTO variables in a FETCH statement being handled by the make_fetch_stmt function, a different set of vulnerabilities than CVE-2005-0245.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03512,
+              "percentile": 0.89694
+            }
+          },
+          {
+            "id": "CVE-2004-0547",
+            "source": "nvd",
+            "description": "Buffer overflow in the ODBC driver for PostgreSQL before 7.2.1 allows remote attackers to cause a denial of service (crash).",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2004-08-06T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02674,
+              "percentile": 0.86453
+            }
+          },
+          {
+            "id": "CVE-2006-0105",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.x before 8.0.6 and 8.1.x before 8.1.2, when running on Windows, allows remote attackers to cause a denial of service (postmaster exit and no new connections) via a large number of simultaneous connection requests.",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2006-01-10T20:03:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02272,
+              "percentile": 0.83847
+            }
+          },
+          {
+            "id": "CVE-2000-1199",
+            "source": "nvd",
+            "description": "PostgreSQL stores usernames and passwords in plaintext in (1) pg_shadow and (2) pg_pwd, which allows attackers with sufficient privileges to gain access to databases.",
+            "cvssScore": 4.6,
+            "cvssSeverity": "MEDIUM",
+            "published": "2001-08-31T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00912,
+              "percentile": 0.61587
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:12",
+          "nvd:cpe:13",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:52:39.600Z"
+      }
+    },
+    {
+      "id": "apim-1",
+      "name": "APIM (3scale)",
+      "eolDate": "2026-04-30",
+      "reference": "3scale API Management Life Cycle - Red Hat Customer Portal",
+      "environments": [],
+      "confidence": "low",
+      "needsReview": true,
+      "reviewNote": "No environment/version row exists for this APIM instance in the source PDF (EOL 30 Apr 2026 entry) - task-tracker-only entry, verify manually",
+      "scan": {
+        "vulnerabilityStatus": "high",
+        "vulnerabilityCount": 20,
+        "highestCvssScore": 7.5,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2026-144294",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via unbounded memory buffering during connection close",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-03T17:35:05Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00921,
+              "percentile": 0.61844
+            }
+          },
+          {
+            "id": "CVE-2026-142245",
+            "source": "redhat",
+            "description": "github.com/getkin/kin-openapi: kin-openapi through 0.153.0 Security Requirement Bypass via Encoded Request Paths",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-02T16:49:56Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00831,
+              "percentile": 0.5915
+            }
+          },
+          {
+            "id": "CVE-2026-140016",
+            "source": "redhat",
+            "description": "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T22:05:09Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00806,
+              "percentile": 0.58404
+            }
+          },
+          {
+            "id": "CVE-2026-140015",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T22:03:04Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00818,
+              "percentile": 0.58777
+            }
+          },
+          {
+            "id": "CVE-2026-140009",
+            "source": "redhat",
+            "description": "ws: ws: Denial of Service via unbounded Pong response buffering",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:38:55Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00994,
+              "percentile": 0.64117
+            }
+          },
+          {
+            "id": "CVE-2026-140005",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper pong payload handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:29:24Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00608,
+              "percentile": 0.50763
+            }
+          },
+          {
+            "id": "CVE-2026-140004",
+            "source": "redhat",
+            "description": "websocket-driver-node: websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:28:07Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00638,
+              "percentile": 0.52208
+            }
+          },
+          {
+            "id": "CVE-2026-140003",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper WebSocket handshake key parsing",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:26:36Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00621,
+              "percentile": 0.51399
+            }
+          },
+          {
+            "id": "CVE-2026-140002",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via memory exhaustion on closed connections",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:23:55Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00621,
+              "percentile": 0.51399
+            }
+          },
+          {
+            "id": "CVE-2026-140001",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via memory exhaustion from incomplete message fragments",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:21:35Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00523,
+              "percentile": 0.45934
+            }
+          },
+          {
+            "id": "CVE-2026-140000",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper memory buffer retention",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:19:36Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00621,
+              "percentile": 0.51398
+            }
+          },
+          {
+            "id": "CVE-2026-137199",
+            "source": "redhat",
+            "description": "cross-spawn: cross-spawn: Command injection on Windows when spawning batch files",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T20:39:53Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01091,
+              "percentile": 0.66866
+            }
+          },
+          {
+            "id": "CVE-2026-134813",
+            "source": "redhat",
+            "description": "websocket-driver: permessage-deflate: websocket-extensions: websocket-driver: Denial of Service via decompression bomb",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-22T21:22:17Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00982,
+              "percentile": 0.63795
+            }
+          },
+          {
+            "id": "CVE-2026-141523",
+            "source": "redhat",
+            "description": "json: json: Denial of Service via out-of-bounds write in JSON.parse",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-01T20:40:10Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00899,
+              "percentile": 0.61191
+            }
+          },
+          {
+            "id": "CVE-2026-140103",
+            "source": "redhat",
+            "description": "http-proxy-middleware: http-proxy-middleware: HTTP request smuggling via improper request body handling",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-11-30T22:43:54Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00788,
+              "percentile": 0.57817
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "redhat",
+          "websearch:skipped",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": true,
+        "scanNote": "No confirmed version for this APIM instance - structured scan skipped pending manual version entry. See needsReview in inventory.json.",
+        "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
+        "lastScanned": "2026-12-11T12:52:40.009Z"
+      }
+    },
+    {
+      "id": "elasticsearch",
+      "name": "Elasticsearch",
+      "eolDate": "2026-04-30",
+      "reference": "OpenShift Operator Life Cycles - Red Hat Customer Portal",
+      "environments": [
+        {
+          "env": "NPU",
+          "version": "2.15"
+        },
+        {
+          "env": "NPM",
+          "version": "2.15"
+        },
+        {
+          "env": "PROD",
+          "version": "2.15"
+        }
+      ],
+      "confidence": "low",
+      "needsReview": true,
+      "reviewNote": "Source PDF row for Elasticsearch reuses OpenShift's reference text verbatim and shows version 2.15 (same as APIM) - this appears to be a data entry error in the source Confluence table itself, not an extraction issue. Verify against the live Confluence page.",
+      "scan": {
+        "vulnerabilityStatus": "high",
+        "vulnerabilityCount": 6,
+        "highestCvssScore": 8.8,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2026-72649",
+            "source": "nvd",
+            "description": "Deserialization of Untrusted Data (CWE-502) in the Elasticsearch machine learning component can lead to remote code execution via Object Injection (CAPEC-586). A specially crafted trained model artifact could cause attacker-controlled logic to execute with a materially broader system-call surface than intended. Exploitation requires an authenticated user with sufficient privileges to create and deploy trained models.",
+            "cvssScore": 8.8,
+            "cvssSeverity": "HIGH",
+            "published": "2026-09-01T20:17:16.853",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00643,
+              "percentile": 0.52443
+            }
+          },
+          {
+            "id": "CVE-2021-22146",
+            "source": "nvd",
+            "description": "All versions of Elastic Cloud Enterprise has the Elasticsearch “anonymous” user enabled by default in deployed clusters. While in the default setting the anonymous user has no permissions and is unable to successfully query any Elasticsearch APIs, an attacker could leverage the anonymous user to gain insight into certain details of a deployed cluster.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2021-07-21T15:15:14.100",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.34969,
+              "percentile": 0.98495
+            }
+          },
+          {
+            "id": "CVE-2018-3826",
+            "source": "nvd",
+            "description": "In Elasticsearch versions 6.0.0-beta1 to 6.2.4 a disclosure flaw was found in the _snapshot API. When the access_key and security_key parameters are set using the _snapshot API they can be exposed as plain text by users able to query the _snapshot API.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2018-09-19T19:29:00.627",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00692,
+              "percentile": 0.54492
+            }
+          },
+          {
+            "id": "CVE-2018-17247",
+            "source": "nvd",
+            "description": "Elasticsearch Security versions 6.5.0 and 6.5.1 contain an XXE flaw in Machine Learning's find_file_structure API. If a policy allowing external network access has been added to Elasticsearch's Java Security Manager then an attacker could send a specially crafted request capable of leaking content of local files on the Elasticsearch node. This could allow a user to access information that they should not have access to.",
+            "cvssScore": 5.9,
+            "cvssSeverity": "MEDIUM",
+            "published": "2018-12-20T22:29:00.427",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01383,
+              "percentile": 0.73403
+            }
+          },
+          {
+            "id": "CVE-2026-78605",
+            "source": "nvd",
+            "description": "Inconsistent Interpretation of HTTP Requests ('HTTP Request Smuggling') (CWE-444) in Elasticsearch can lead to information disclosure via HTTP Request Smuggling (CAPEC-33). Under specific proxy deployment configurations, a network attacker could obtain confidential responses intended for other authenticated users.",
+            "cvssScore": 5.9,
+            "cvssSeverity": "MEDIUM",
+            "published": "2026-09-01T20:17:23.757",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00212,
+              "percentile": 0.11927
+            }
+          },
+          {
+            "id": "CVE-2026-78607",
+            "source": "nvd",
+            "description": "Missing Authorization (CWE-862) in the Elasticsearch custom inference service can lead to information disclosure via Privilege Abuse (CAPEC-122). A user holding only inference execution privileges could cause outbound inference traffic to be directed to a destination of their choosing and could cause administrator-provisioned credentials to be exposed.",
+            "cvssScore": 5.4,
+            "cvssSeverity": "MEDIUM",
+            "published": "2026-09-01T20:17:24.030",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00193,
+              "percentile": 0.09291
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:2.15",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": true,
+        "scanNote": "Version 2.15 in inventory.json is flagged as a likely source-data copy/paste error (shares OpenShift's reference text) - verify against Confluence before trusting scan results.",
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:52:46.937Z"
+      }
+    },
+    {
+      "id": "openshift",
+      "name": "OpenShift Container Platform",
+      "eolDate": "2026-06-25",
+      "reference": "OpenShift Operator Life Cycles - Red Hat Customer Portal",
+      "environments": [
+        {
+          "env": "NPU",
+          "version": "4.16"
+        },
+        {
+          "env": "NPM",
+          "version": "4.16"
+        },
+        {
+          "env": "PROD",
+          "version": "4.16"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 40,
+        "highestCvssScore": 9.8,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2015-8103",
+            "source": "nvd",
+            "description": "The Jenkins CLI subsystem in Jenkins before 1.638 and LTS before 1.625.2 allows remote attackers to execute arbitrary code via a crafted serialized Java object, related to a problematic webapps/ROOT/WEB-INF/lib/commons-collections-*.jar file and the \"Groovy variant in 'ysoserial'\".",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2015-11-25T20:59:19.560",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.91865,
+              "percentile": 0.99819
+            }
+          },
+          {
+            "id": "CVE-2017-17485",
+            "source": "nvd",
+            "description": "FasterXML jackson-databind through 2.8.10 and 2.9.x through 2.9.3 allows unauthenticated remote code execution because of an incomplete fix for the CVE-2017-7525 deserialization flaw. This is exploitable by sending maliciously crafted JSON input to the readValue method of the ObjectMapper, bypassing a blacklist that is ineffective if the Spring libraries are available in the classpath.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-01-10T18:29:01.167",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.49727,
+              "percentile": 0.98937
+            }
+          },
+          {
+            "id": "CVE-2017-15095",
+            "source": "nvd",
+            "description": "A deserialization flaw was discovered in the jackson-databind in versions before 2.8.10 and 2.9.1, which could allow an unauthenticated user to perform code execution by sending the maliciously crafted input to the readValue method of the ObjectMapper. This issue extends the previous flaw CVE-2017-7525 by blacklisting more classes that could be used maliciously.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-02-06T15:29:00.233",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.08357,
+              "percentile": 0.95166
+            }
+          },
+          {
+            "id": "CVE-2017-7525",
+            "source": "nvd",
+            "description": "A deserialization flaw was discovered in the jackson-databind, versions before 2.6.7.1, 2.7.9.1 and 2.8.9, which could allow an unauthenticated user to perform code execution by sending the maliciously crafted input to the readValue method of the ObjectMapper.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-02-06T15:29:00.297",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.37721,
+              "percentile": 0.98597
+            }
+          },
+          {
+            "id": "CVE-2018-12910",
+            "source": "nvd",
+            "description": "The get_cookies function in soup-cookie-jar.c in libsoup 2.63.2 allows attackers to have unspecified impact via an empty hostname.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-07-05T18:29:00.423",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04124,
+              "percentile": 0.91203
+            }
+          },
+          {
+            "id": "CVE-2017-7481",
+            "source": "nvd",
+            "description": "Ansible before versions 2.3.1.0 and 2.4.0.0 fails to properly mark lookup-plugin results as unsafe. If an attacker could control the results of lookup() calls, they could inject Unicode strings to be parsed by the jinja2 templating system, resulting in code execution. By default, the jinja2 templating language is now marked as 'unsafe' and is not evaluated.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-07-19T13:29:00.340",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04575,
+              "percentile": 0.91972
+            }
+          },
+          {
+            "id": "CVE-2026-133569",
+            "source": "redhat",
+            "description": "Unbound: Possible arbitrary code execution when jostling a DNS-over-QUIC stream",
+            "severity": "critical",
+            "cvssScore": 9.5,
+            "cvssSeverity": "CRITICAL",
+            "published": "2026-12-09T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00531,
+              "percentile": 0.46485
+            }
+          },
+          {
+            "id": "CVE-2026-133557",
+            "source": "redhat",
+            "description": "unbound: Possible arbitrary code execution via the DNS-over-QUIC acknowledgment",
+            "severity": "critical",
+            "cvssScore": 9.5,
+            "cvssSeverity": "CRITICAL",
+            "published": "2026-12-09T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00531,
+              "percentile": 0.46486
+            }
+          },
+          {
+            "id": "CVE-2018-10843",
+            "source": "nvd",
+            "description": "source-to-image component of Openshift Container Platform before versions atomic-openshift 3.7.53, atomic-openshift 3.9.31 is vulnerable to a privilege escalation which allows the assemble script to run as the root user in a non-privileged container. An attacker can use this flaw to open network connections, and possibly other actions, on the host which are normally only available to a root user.",
+            "cvssScore": 8.5,
+            "cvssSeverity": "HIGH",
+            "published": "2018-07-02T17:29:00.207",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01388,
+              "percentile": 0.73506
+            }
+          },
+          {
+            "id": "CVE-2018-5968",
+            "source": "nvd",
+            "description": "FasterXML jackson-databind through 2.8.11 and 2.9.x through 2.9.3 allows unauthenticated remote code execution because of an incomplete fix for the CVE-2017-7525 and CVE-2017-17485 deserialization flaws. This is exploitable via two different gadgets that bypass a blacklist.",
+            "cvssScore": 8.1,
+            "cvssSeverity": "HIGH",
+            "published": "2018-01-22T04:29:00.327",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.07245,
+              "percentile": 0.9456
+            }
+          },
+          {
+            "id": "CVE-2018-16540",
+            "source": "nvd",
+            "description": "In Artifex Ghostscript before 9.24, attackers able to supply crafted PostScript files to the builtin PDF14 converter could use a use-after-free in copydevice handling to crash the interpreter or possibly have unspecified other impact.",
+            "cvssScore": 7.8,
+            "cvssSeverity": "HIGH",
+            "published": "2018-09-05T18:29:00.637",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01561,
+              "percentile": 0.76371
+            }
+          },
+          {
+            "id": "CVE-2018-14632",
+            "source": "nvd",
+            "description": "An out of bound write can occur when patching an Openshift object using the 'oc patch' functionality in OpenShift Container Platform before 3.7. An attacker can use this flaw to cause a denial of service attack on the Openshift master api service which provides cluster management.",
+            "cvssScore": 7.7,
+            "cvssSeverity": "HIGH",
+            "published": "2018-09-06T14:29:00.587",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02229,
+              "percentile": 0.83544
+            }
+          },
+          {
+            "id": "CVE-2018-12115",
+            "source": "nvd",
+            "description": "In all versions of Node.js prior to 6.14.4, 8.11.4 and 10.9.0 when used with UCS-2 encoding (recognized by Node.js under the names `'ucs2'`, `'ucs-2'`, `'utf16le'` and `'utf-16le'`), `Buffer#write()` can be abused to write outside of the bounds of a single `Buffer`. Writes that start from the second-to-last position of a buffer cause a miscalculation of the maximum length of the input bytes to be written.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2018-08-21T12:29:00.210",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.07779,
+              "percentile": 0.94871
+            }
+          },
+          {
+            "id": "CVE-2026-110538",
+            "source": "redhat",
+            "description": "samba: Samba AD low-privilege authenticated LDAP access allows modification to internal LDB special DNs, which permits a domain takeover",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-10T00:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-122991",
+            "source": "redhat",
+            "description": "ironic: ironic: agent_secret_token returned unredacted by the unauthenticated /v1/lookup endpoint below API microversion 1.62",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-09T15:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00816,
+              "percentile": 0.58715
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:4.16",
+          "redhat",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:52:54.088Z"
+      }
+    },
+    {
+      "id": "postgresql-mft",
+      "name": "PostgreSQL Cluster - MFT",
+      "eolDate": "2026-11-12",
+      "reference": "PostgreSQL: Versioning Policy",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "14"
+        },
+        {
+          "env": "SIT2",
+          "version": "14"
+        },
+        {
+          "env": "PROD",
+          "version": "14"
+        }
+      ],
+      "confidence": "medium",
+      "needsReview": true,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 20,
+        "highestCvssScore": 10,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2002-1399",
+            "source": "nvd",
+            "description": "Unknown vulnerability in cash_out and possibly other functions in PostgreSQL 7.2.1 and earlier, and possibly later versions before 7.2.3, with unknown impact, based on an invalid integer input which is processed as a different data type, as demonstrated using cash_out(2).",
+            "cvssScore": 10,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01791,
+              "percentile": 0.79365
+            }
+          },
+          {
+            "id": "CVE-2002-0802",
+            "source": "nvd",
+            "description": "The multibyte support in PostgreSQL 6.5.x with SQL_ASCII encoding consumes an extra character when processing a character that cannot be converted, which could remove an escape character from the query and make the application subject to SQL injection attacks.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-08-12T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01085,
+              "percentile": 0.66732
+            }
+          },
+          {
+            "id": "CVE-2002-1657",
+            "source": "nvd",
+            "description": "PostgreSQL uses the username for a salt when generating passwords, which makes it easier for remote attackers to guess passwords via a brute force attack.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-12-31T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01272,
+              "percentile": 0.71165
+            }
+          },
+          {
+            "id": "CVE-2002-1397",
+            "source": "nvd",
+            "description": "Vulnerability in the cash_words() function for PostgreSQL 7.2 and earlier allows local users to cause a denial of service and possibly execute arbitrary code via a large negative argument, possibly triggering an integer signedness error or buffer overflow.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02754,
+              "percentile": 0.86861
+            }
+          },
+          {
+            "id": "CVE-2002-1400",
+            "source": "nvd",
+            "description": "Heap-based buffer overflow in the repeat() function for PostgreSQL before 7.2.2 allows attackers to execute arbitrary code by causing repeat() to generate a large string.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03937,
+              "percentile": 0.90814
+            }
+          },
+          {
+            "id": "CVE-2003-0901",
+            "source": "nvd",
+            "description": "Buffer overflow in to_ascii for PostgreSQL 7.2.x, and 7.3.x before 7.3.4, allows remote attackers to execute arbitrary code.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-11-03T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04754,
+              "percentile": 0.92221
+            }
+          },
+          {
+            "id": "CVE-2005-0245",
+            "source": "nvd",
+            "description": "Buffer overflow in gram.y for PostgreSQL 8.0.0 and earlier may allow attackers to execute arbitrary code via a large number of arguments to a refcursor function (gram.y), which leads to a heap-based buffer overflow, a different vulnerability than CVE-2005-0247.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-02-01T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.14473,
+              "percentile": 0.96775
+            }
+          },
+          {
+            "id": "CVE-2005-1409",
+            "source": "nvd",
+            "description": "PostgreSQL 7.3.x through 8.0.x gives public EXECUTE access to certain character conversion functions, which allows unprivileged users to call those functions with malicious values, with unknown impact, aka the \"Character conversion vulnerability.\"",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-05-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02045,
+              "percentile": 0.82058
+            }
+          },
+          {
+            "id": "CVE-2002-1642",
+            "source": "nvd",
+            "description": "PostgreSQL 7.2.1 and 7.2.2 allows local users to delete transaction log (pg_clog) data and cause a denial of service (data loss) via the VACUUM command.",
+            "cvssScore": 7.2,
+            "cvssSeverity": "HIGH",
+            "published": "2002-10-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00435,
+              "percentile": 0.39545
+            }
+          },
+          {
+            "id": "CVE-2002-1401",
+            "source": "nvd",
+            "description": "Buffer overflows in (1) circle_poly, (2) path_encode and (3) path_add (also incorrectly identified as path_addr) for PostgreSQL 7.2.3 and earlier allow attackers to cause a denial of service and possibly execute arbitrary code, possibly as a result of an integer overflow.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02192,
+              "percentile": 0.83263
+            }
+          },
+          {
+            "id": "CVE-2005-0244",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.0 and earlier allows local users to bypass the EXECUTE permission check for functions by using the CREATE AGGREGATE command.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01968,
+              "percentile": 0.81332
+            }
+          },
+          {
+            "id": "CVE-2005-0247",
+            "source": "nvd",
+            "description": "Multiple buffer overflows in gram.y for PostgreSQL 8.0.1 and earlier may allow attackers to execute arbitrary code via (1) a large number of variables in a SQL statement being handled by the read_sql_construct function, (2) a large number of INTO variables in a SELECT statement being handled by the make_select_stmt function, (3) a large number of arbitrary variables in a SELECT statement being handled by the make_select_stmt function, and (4) a large number of INTO variables in a FETCH statement being handled by the make_fetch_stmt function, a different set of vulnerabilities than CVE-2005-0245.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03512,
+              "percentile": 0.89694
+            }
+          },
+          {
+            "id": "CVE-2004-0547",
+            "source": "nvd",
+            "description": "Buffer overflow in the ODBC driver for PostgreSQL before 7.2.1 allows remote attackers to cause a denial of service (crash).",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2004-08-06T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02674,
+              "percentile": 0.86453
+            }
+          },
+          {
+            "id": "CVE-2006-0105",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.x before 8.0.6 and 8.1.x before 8.1.2, when running on Windows, allows remote attackers to cause a denial of service (postmaster exit and no new connections) via a large number of simultaneous connection requests.",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2006-01-10T20:03:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02272,
+              "percentile": 0.83847
+            }
+          },
+          {
+            "id": "CVE-2000-1199",
+            "source": "nvd",
+            "description": "PostgreSQL stores usernames and passwords in plaintext in (1) pg_shadow and (2) pg_pwd, which allows attackers with sufficient privileges to gain access to databases.",
+            "cvssScore": 4.6,
+            "cvssSeverity": "MEDIUM",
+            "published": "2001-08-31T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00912,
+              "percentile": 0.61587
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:14",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:01.279Z"
+      }
+    },
+    {
+      "id": "postgresql-esb-neodps",
+      "name": "PostgreSQL Cluster - ESB/NeoDPS",
+      "eolDate": "2026-11-12",
+      "reference": "PostgreSQL: Versioning Policy",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "14"
+        },
+        {
+          "env": "TEST",
+          "version": "14"
+        },
+        {
+          "env": "SIT2",
+          "version": "14"
+        },
+        {
+          "env": "SIT3",
+          "version": "14"
+        },
+        {
+          "env": "PROD",
+          "version": "14"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 20,
+        "highestCvssScore": 10,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2002-1399",
+            "source": "nvd",
+            "description": "Unknown vulnerability in cash_out and possibly other functions in PostgreSQL 7.2.1 and earlier, and possibly later versions before 7.2.3, with unknown impact, based on an invalid integer input which is processed as a different data type, as demonstrated using cash_out(2).",
+            "cvssScore": 10,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01791,
+              "percentile": 0.79365
+            }
+          },
+          {
+            "id": "CVE-2002-0802",
+            "source": "nvd",
+            "description": "The multibyte support in PostgreSQL 6.5.x with SQL_ASCII encoding consumes an extra character when processing a character that cannot be converted, which could remove an escape character from the query and make the application subject to SQL injection attacks.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-08-12T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01085,
+              "percentile": 0.66732
+            }
+          },
+          {
+            "id": "CVE-2002-1657",
+            "source": "nvd",
+            "description": "PostgreSQL uses the username for a salt when generating passwords, which makes it easier for remote attackers to guess passwords via a brute force attack.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-12-31T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01272,
+              "percentile": 0.71165
+            }
+          },
+          {
+            "id": "CVE-2002-1397",
+            "source": "nvd",
+            "description": "Vulnerability in the cash_words() function for PostgreSQL 7.2 and earlier allows local users to cause a denial of service and possibly execute arbitrary code via a large negative argument, possibly triggering an integer signedness error or buffer overflow.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02754,
+              "percentile": 0.86861
+            }
+          },
+          {
+            "id": "CVE-2002-1400",
+            "source": "nvd",
+            "description": "Heap-based buffer overflow in the repeat() function for PostgreSQL before 7.2.2 allows attackers to execute arbitrary code by causing repeat() to generate a large string.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03937,
+              "percentile": 0.90814
+            }
+          },
+          {
+            "id": "CVE-2003-0901",
+            "source": "nvd",
+            "description": "Buffer overflow in to_ascii for PostgreSQL 7.2.x, and 7.3.x before 7.3.4, allows remote attackers to execute arbitrary code.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-11-03T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04754,
+              "percentile": 0.92221
+            }
+          },
+          {
+            "id": "CVE-2005-0245",
+            "source": "nvd",
+            "description": "Buffer overflow in gram.y for PostgreSQL 8.0.0 and earlier may allow attackers to execute arbitrary code via a large number of arguments to a refcursor function (gram.y), which leads to a heap-based buffer overflow, a different vulnerability than CVE-2005-0247.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-02-01T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.14473,
+              "percentile": 0.96775
+            }
+          },
+          {
+            "id": "CVE-2005-1409",
+            "source": "nvd",
+            "description": "PostgreSQL 7.3.x through 8.0.x gives public EXECUTE access to certain character conversion functions, which allows unprivileged users to call those functions with malicious values, with unknown impact, aka the \"Character conversion vulnerability.\"",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-05-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02045,
+              "percentile": 0.82058
+            }
+          },
+          {
+            "id": "CVE-2002-1642",
+            "source": "nvd",
+            "description": "PostgreSQL 7.2.1 and 7.2.2 allows local users to delete transaction log (pg_clog) data and cause a denial of service (data loss) via the VACUUM command.",
+            "cvssScore": 7.2,
+            "cvssSeverity": "HIGH",
+            "published": "2002-10-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00435,
+              "percentile": 0.39545
+            }
+          },
+          {
+            "id": "CVE-2002-1401",
+            "source": "nvd",
+            "description": "Buffer overflows in (1) circle_poly, (2) path_encode and (3) path_add (also incorrectly identified as path_addr) for PostgreSQL 7.2.3 and earlier allow attackers to cause a denial of service and possibly execute arbitrary code, possibly as a result of an integer overflow.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02192,
+              "percentile": 0.83263
+            }
+          },
+          {
+            "id": "CVE-2005-0244",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.0 and earlier allows local users to bypass the EXECUTE permission check for functions by using the CREATE AGGREGATE command.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01968,
+              "percentile": 0.81332
+            }
+          },
+          {
+            "id": "CVE-2005-0247",
+            "source": "nvd",
+            "description": "Multiple buffer overflows in gram.y for PostgreSQL 8.0.1 and earlier may allow attackers to execute arbitrary code via (1) a large number of variables in a SQL statement being handled by the read_sql_construct function, (2) a large number of INTO variables in a SELECT statement being handled by the make_select_stmt function, (3) a large number of arbitrary variables in a SELECT statement being handled by the make_select_stmt function, and (4) a large number of INTO variables in a FETCH statement being handled by the make_fetch_stmt function, a different set of vulnerabilities than CVE-2005-0245.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03512,
+              "percentile": 0.89694
+            }
+          },
+          {
+            "id": "CVE-2004-0547",
+            "source": "nvd",
+            "description": "Buffer overflow in the ODBC driver for PostgreSQL before 7.2.1 allows remote attackers to cause a denial of service (crash).",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2004-08-06T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02674,
+              "percentile": 0.86453
+            }
+          },
+          {
+            "id": "CVE-2006-0105",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.x before 8.0.6 and 8.1.x before 8.1.2, when running on Windows, allows remote attackers to cause a denial of service (postmaster exit and no new connections) via a large number of simultaneous connection requests.",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2006-01-10T20:03:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02272,
+              "percentile": 0.83847
+            }
+          },
+          {
+            "id": "CVE-2000-1199",
+            "source": "nvd",
+            "description": "PostgreSQL stores usernames and passwords in plaintext in (1) pg_shadow and (2) pg_pwd, which allows attackers with sufficient privileges to gain access to databases.",
+            "cvssScore": 4.6,
+            "cvssSeverity": "MEDIUM",
+            "published": "2001-08-31T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00912,
+              "percentile": 0.61587
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:14",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:08.236Z"
+      }
+    },
+    {
+      "id": "postgresql-fme",
+      "name": "PostgreSQL Cluster - FME",
+      "eolDate": "2026-11-12",
+      "reference": "PostgreSQL: Versioning Policy",
+      "environments": [
+        {
+          "env": "TEST",
+          "version": "14"
+        },
+        {
+          "env": "SIT2",
+          "version": "14"
+        },
+        {
+          "env": "SIT3",
+          "version": "14"
+        },
+        {
+          "env": "PROD",
+          "version": "14"
+        }
+      ],
+      "confidence": "medium",
+      "needsReview": true,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 20,
+        "highestCvssScore": 10,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2002-1399",
+            "source": "nvd",
+            "description": "Unknown vulnerability in cash_out and possibly other functions in PostgreSQL 7.2.1 and earlier, and possibly later versions before 7.2.3, with unknown impact, based on an invalid integer input which is processed as a different data type, as demonstrated using cash_out(2).",
+            "cvssScore": 10,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01791,
+              "percentile": 0.79365
+            }
+          },
+          {
+            "id": "CVE-2002-0802",
+            "source": "nvd",
+            "description": "The multibyte support in PostgreSQL 6.5.x with SQL_ASCII encoding consumes an extra character when processing a character that cannot be converted, which could remove an escape character from the query and make the application subject to SQL injection attacks.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-08-12T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01085,
+              "percentile": 0.66732
+            }
+          },
+          {
+            "id": "CVE-2002-1657",
+            "source": "nvd",
+            "description": "PostgreSQL uses the username for a salt when generating passwords, which makes it easier for remote attackers to guess passwords via a brute force attack.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2002-12-31T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01272,
+              "percentile": 0.71165
+            }
+          },
+          {
+            "id": "CVE-2002-1397",
+            "source": "nvd",
+            "description": "Vulnerability in the cash_words() function for PostgreSQL 7.2 and earlier allows local users to cause a denial of service and possibly execute arbitrary code via a large negative argument, possibly triggering an integer signedness error or buffer overflow.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02754,
+              "percentile": 0.86861
+            }
+          },
+          {
+            "id": "CVE-2002-1400",
+            "source": "nvd",
+            "description": "Heap-based buffer overflow in the repeat() function for PostgreSQL before 7.2.2 allows attackers to execute arbitrary code by causing repeat() to generate a large string.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03937,
+              "percentile": 0.90814
+            }
+          },
+          {
+            "id": "CVE-2003-0901",
+            "source": "nvd",
+            "description": "Buffer overflow in to_ascii for PostgreSQL 7.2.x, and 7.3.x before 7.3.4, allows remote attackers to execute arbitrary code.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2003-11-03T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04754,
+              "percentile": 0.92221
+            }
+          },
+          {
+            "id": "CVE-2005-0245",
+            "source": "nvd",
+            "description": "Buffer overflow in gram.y for PostgreSQL 8.0.0 and earlier may allow attackers to execute arbitrary code via a large number of arguments to a refcursor function (gram.y), which leads to a heap-based buffer overflow, a different vulnerability than CVE-2005-0247.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-02-01T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.14473,
+              "percentile": 0.96775
+            }
+          },
+          {
+            "id": "CVE-2005-1409",
+            "source": "nvd",
+            "description": "PostgreSQL 7.3.x through 8.0.x gives public EXECUTE access to certain character conversion functions, which allows unprivileged users to call those functions with malicious values, with unknown impact, aka the \"Character conversion vulnerability.\"",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2005-05-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02045,
+              "percentile": 0.82058
+            }
+          },
+          {
+            "id": "CVE-2002-1642",
+            "source": "nvd",
+            "description": "PostgreSQL 7.2.1 and 7.2.2 allows local users to delete transaction log (pg_clog) data and cause a denial of service (data loss) via the VACUUM command.",
+            "cvssScore": 7.2,
+            "cvssSeverity": "HIGH",
+            "published": "2002-10-03T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00435,
+              "percentile": 0.39545
+            }
+          },
+          {
+            "id": "CVE-2002-1401",
+            "source": "nvd",
+            "description": "Buffer overflows in (1) circle_poly, (2) path_encode and (3) path_add (also incorrectly identified as path_addr) for PostgreSQL 7.2.3 and earlier allow attackers to cause a denial of service and possibly execute arbitrary code, possibly as a result of an integer overflow.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2003-01-17T05:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02192,
+              "percentile": 0.83263
+            }
+          },
+          {
+            "id": "CVE-2005-0244",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.0 and earlier allows local users to bypass the EXECUTE permission check for functions by using the CREATE AGGREGATE command.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01968,
+              "percentile": 0.81332
+            }
+          },
+          {
+            "id": "CVE-2005-0247",
+            "source": "nvd",
+            "description": "Multiple buffer overflows in gram.y for PostgreSQL 8.0.1 and earlier may allow attackers to execute arbitrary code via (1) a large number of variables in a SQL statement being handled by the read_sql_construct function, (2) a large number of INTO variables in a SELECT statement being handled by the make_select_stmt function, (3) a large number of arbitrary variables in a SELECT statement being handled by the make_select_stmt function, and (4) a large number of INTO variables in a FETCH statement being handled by the make_fetch_stmt function, a different set of vulnerabilities than CVE-2005-0245.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2005-05-02T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03512,
+              "percentile": 0.89694
+            }
+          },
+          {
+            "id": "CVE-2004-0547",
+            "source": "nvd",
+            "description": "Buffer overflow in the ODBC driver for PostgreSQL before 7.2.1 allows remote attackers to cause a denial of service (crash).",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2004-08-06T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02674,
+              "percentile": 0.86453
+            }
+          },
+          {
+            "id": "CVE-2006-0105",
+            "source": "nvd",
+            "description": "PostgreSQL 8.0.x before 8.0.6 and 8.1.x before 8.1.2, when running on Windows, allows remote attackers to cause a denial of service (postmaster exit and no new connections) via a large number of simultaneous connection requests.",
+            "cvssScore": 5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2006-01-10T20:03:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02272,
+              "percentile": 0.83847
+            }
+          },
+          {
+            "id": "CVE-2000-1199",
+            "source": "nvd",
+            "description": "PostgreSQL stores usernames and passwords in plaintext in (1) pg_shadow and (2) pg_pwd, which allows attackers with sufficient privileges to gain access to databases.",
+            "cvssScore": 4.6,
+            "cvssSeverity": "MEDIUM",
+            "published": "2001-08-31T04:00:00.000",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00912,
+              "percentile": 0.61587
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:14",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:15.363Z"
+      }
+    },
+    {
+      "id": "redhat-sso",
+      "name": "Red Hat SSO (Keycloak)",
+      "eolDate": "2026-11-13",
+      "reference": "Red Hat build of Keycloak Life Cycle and Support Policies",
+      "environments": [
+        {
+          "env": "NPU",
+          "version": "7.6.6"
+        },
+        {
+          "env": "NPM",
+          "version": "7.6.6"
+        },
+        {
+          "env": "PROD",
+          "version": "7.6.6"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "high",
+        "vulnerabilityCount": 24,
+        "highestCvssScore": 7.5,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2017-12159",
+            "source": "nvd",
+            "description": "It was found that the cookie used for CSRF prevention in Keycloak was not unique to each session. An attacker could use this flaw to gain access to an authenticated user session, leading to possible information disclosure or further attacks.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2017-10-26T17:29:00.267",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02711,
+              "percentile": 0.86645
+            }
+          },
+          {
+            "id": "CVE-2026-140242",
+            "source": "redhat",
+            "description": "tar: node-tar: Denial of Service via non-finite PAX header size",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T17:41:28Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00889,
+              "percentile": 0.60904
+            }
+          },
+          {
+            "id": "CVE-2026-140240",
+            "source": "redhat",
+            "description": "tar: node-tar: Denial of Service via crafted archive path handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T17:28:11Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00866,
+              "percentile": 0.60234
+            }
+          },
+          {
+            "id": "CVE-2026-140239",
+            "source": "redhat",
+            "description": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T17:23:34Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00438,
+              "percentile": 0.39815
+            }
+          },
+          {
+            "id": "CVE-2026-140234",
+            "source": "redhat",
+            "description": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T17:09:39Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00701,
+              "percentile": 0.54822
+            }
+          },
+          {
+            "id": "CVE-2026-140230",
+            "source": "redhat",
+            "description": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T16:52:03Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.0081,
+              "percentile": 0.58528
+            }
+          },
+          {
+            "id": "CVE-2026-140229",
+            "source": "redhat",
+            "description": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-01T16:48:35Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.008,
+              "percentile": 0.5819
+            }
+          },
+          {
+            "id": "CVE-2026-140005",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper pong payload handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:29:24Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00608,
+              "percentile": 0.50763
+            }
+          },
+          {
+            "id": "CVE-2026-140004",
+            "source": "redhat",
+            "description": "websocket-driver-node: websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:28:07Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00638,
+              "percentile": 0.52208
+            }
+          },
+          {
+            "id": "CVE-2016-8629",
+            "source": "nvd",
+            "description": "Red Hat Keycloak before version 2.4.0 did not correctly check permissions when handling service account user deletion requests sent to the rest server. An attacker with service account authentication could use this flaw to bypass normal permissions and delete users in a separate realm.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2018-03-12T15:29:00.210",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01901,
+              "percentile": 0.80631
+            }
+          },
+          {
+            "id": "CVE-2017-2585",
+            "source": "nvd",
+            "description": "Red Hat Keycloak before version 2.5.1 has an implementation of HMAC verification for JWS tokens that uses a method that runs in non-constant time, potentially leaving the application vulnerable to timing attacks.",
+            "cvssScore": 5.9,
+            "cvssSeverity": "MEDIUM",
+            "published": "2018-03-12T15:29:00.397",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01974,
+              "percentile": 0.81394
+            }
+          },
+          {
+            "id": "CVE-2017-12158",
+            "source": "nvd",
+            "description": "It was found that Keycloak would accept a HOST header URL in the admin console and use it to determine web resource locations. An attacker could use this flaw against an authenticated user to attain reflected XSS via a malicious server.",
+            "cvssScore": 5.4,
+            "cvssSeverity": "MEDIUM",
+            "published": "2017-10-26T17:29:00.203",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01021,
+              "percentile": 0.64896
+            }
+          },
+          {
+            "id": "CVE-2026-148842",
+            "source": "redhat",
+            "description": "",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-09T10:58:49Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00407,
+              "percentile": 0.36948
+            }
+          },
+          {
+            "id": "CVE-2026-148844",
+            "source": "redhat",
+            "description": "keycloak-services: keycloak-services: Refresh token reuse detection bypass via silent re-authorization",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-09T10:52:23Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00557,
+              "percentile": 0.47985
+            }
+          },
+          {
+            "id": "CVE-2026-148848",
+            "source": "redhat",
+            "description": "",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-09T10:41:34Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00281,
+              "percentile": 0.21916
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:7.6.6",
+          "redhat",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:22.456Z"
+      }
+    },
+    {
+      "id": "apim-2",
+      "name": "APIM (instance 2)",
+      "eolDate": "2026-11-15",
+      "reference": "3scale API Management Life Cycle - Red Hat Customer Portal",
+      "environments": [
+        {
+          "env": "NPU",
+          "version": "2.15"
+        },
+        {
+          "env": "NPM",
+          "version": "2.15"
+        },
+        {
+          "env": "PROD",
+          "version": "2.15"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "reviewNote": null,
+      "scan": {
+        "vulnerabilityStatus": "high",
+        "vulnerabilityCount": 33,
+        "highestCvssScore": 8.8,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2021-3656",
+            "source": "nvd",
+            "description": "A flaw was found in the KVM's AMD code for supporting SVM nested virtualization. The flaw occurs when processing the VMCB (virtual machine control block) provided by the L1 guest to spawn/handle a nested guest (L2). Due to improper validation of the \"virt_ext\" field, this issue could allow a malicious L1 to disable both VMLOAD/VMSAVE intercepts and VLS (Virtual VMLOAD/VMSAVE) for the L2 guest. As a result, the L2 guest would be allowed to read/write physical pages of the host, resulting in a crash of the entire system, leak of sensitive data or potential guest-to-host escape.",
+            "cvssScore": 8.8,
+            "cvssSeverity": "HIGH",
+            "published": "2022-03-04T19:15:08.677",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00658,
+              "percentile": 0.5309
+            }
+          },
+          {
+            "id": "CVE-2022-1414",
+            "source": "nvd",
+            "description": "3scale API Management 2 does not perform adequate sanitation for user input in multiple fields. An authenticated user could use this flaw to inject scripts and possibly gain access to sensitive information or conduct further attacks.",
+            "cvssScore": 8.8,
+            "cvssSeverity": "HIGH",
+            "published": "2022-10-19T18:15:11.707",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00936,
+              "percentile": 0.62359
+            }
+          },
+          {
+            "id": "CVE-2019-10216",
+            "source": "nvd",
+            "description": "In ghostscript before version 9.50, the .buildfont1 procedure did not properly secure its privileged calls, enabling scripts to bypass `-dSAFER` restrictions. An attacker could abuse this flaw by creating a specially crafted PostScript file that could escalate privileges and access files outside of restricted areas.",
+            "cvssScore": 7.8,
+            "cvssSeverity": "HIGH",
+            "published": "2019-11-27T13:15:10.747",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02289,
+              "percentile": 0.83966
+            }
+          },
+          {
+            "id": "CVE-2022-0330",
+            "source": "nvd",
+            "description": "A random memory access flaw was found in the Linux kernel's GPU i915 kernel driver functionality in the way a user may run malicious code on the GPU. This flaw allows a local user to crash the system or escalate their privileges on the system.",
+            "cvssScore": 7.8,
+            "cvssSeverity": "HIGH",
+            "published": "2022-03-25T19:15:10.027",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00382,
+              "percentile": 0.34357
+            }
+          },
+          {
+            "id": "CVE-2019-14852",
+            "source": "nvd",
+            "description": "A flaw was found in 3scale’s APIcast gateway that enabled the TLS 1.0 protocol. An attacker could target traffic using this weaker protocol and break its encryption, gaining access to unauthorized information. Version shipped in Red Hat 3scale API Management Platform is vulnerable to this issue.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2021-03-18T20:15:12.660",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00433,
+              "percentile": 0.39352
+            }
+          },
+          {
+            "id": "CVE-2024-10295",
+            "source": "nvd",
+            "description": "A flaw was found in Gateway. Sending a non-base64 'basic' auth with special characters can cause APICast to incorrectly authenticate a request. A malformed basic authentication header containing special characters bypasses authentication and allows unauthorized access to the backend. This issue can occur due to a failure in the base64 decoding process, which causes APICast to skip the rest of the authentication checks and proceed with routing the request upstream.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2024-10-24T18:15:05.597",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00393,
+              "percentile": 0.35486
+            }
+          },
+          {
+            "id": "CVE-2026-46625",
+            "source": "nvd",
+            "description": "JavaScript Cookie is a JavaScript API for handling cookies, client-side. Prior to version 3.0.7, js-cookie's internal assign() helper copies properties with for...in + plain assignment. When the source object is produced by JSON.parse, the JSON object's \"__proto__\" member is an own enumerable property, so the for…in enumerates it and the target[key] = source[key] write triggers the Object.prototype.__proto__ setter on the fresh target ({}). The result is a per-instance prototype hijack: Object.prototype itself is untouched, but the merged attributes object now inherits attacker-controlled keys. Because the consuming set() function then enumerates the merged object with another for...in, every key the attacker placed on the polluted prototype lands in the resulting Set-Cookie string as an attribute pair. The attacker can set domain=, secure=, samesite=, expires=, and path= on cookies whose attributes the developer thought were locked down. This issue has been patched in version 3.0.7.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2026-06-10T22:16:59.613",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00919,
+              "percentile": 0.61801
+            }
+          },
+          {
+            "id": "CVE-2026-144294",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via unbounded memory buffering during connection close",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-03T17:35:05Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00921,
+              "percentile": 0.61844
+            }
+          },
+          {
+            "id": "CVE-2026-142245",
+            "source": "redhat",
+            "description": "github.com/getkin/kin-openapi: kin-openapi through 0.153.0 Security Requirement Bypass via Encoded Request Paths",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-02T16:49:56Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00831,
+              "percentile": 0.5915
+            }
+          },
+          {
+            "id": "CVE-2026-140016",
+            "source": "redhat",
+            "description": "rubygem-websocket-driver: websocket-driver: Message corruption and denial of service triggered by crafted client message",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T22:05:09Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00806,
+              "percentile": 0.58404
+            }
+          },
+          {
+            "id": "CVE-2026-140015",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via unbounded buffer growth during connection closure",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T22:03:04Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00818,
+              "percentile": 0.58777
+            }
+          },
+          {
+            "id": "CVE-2026-140009",
+            "source": "redhat",
+            "description": "ws: ws: Denial of Service via unbounded Pong response buffering",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:38:55Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00994,
+              "percentile": 0.64117
+            }
+          },
+          {
+            "id": "CVE-2026-140005",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper pong payload handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:29:24Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00608,
+              "percentile": 0.50763
+            }
+          },
+          {
+            "id": "CVE-2026-140004",
+            "source": "redhat",
+            "description": "websocket-driver-node: websocket-driver: Denial of Service via crafted byte sequence in legacy WebSocket parser",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:28:07Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00638,
+              "percentile": 0.52208
+            }
+          },
+          {
+            "id": "CVE-2026-140003",
+            "source": "redhat",
+            "description": "websocket-driver: websocket-driver: Denial of Service via improper WebSocket handshake key parsing",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-11-30T21:26:36Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00621,
+              "percentile": 0.51399
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:2.15",
+          "redhat",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:30.015Z"
+      }
+    },
+    {
+      "id": "fme-safe-software",
+      "name": "FME (Safe Software)",
+      "eolDate": "2026-12-05",
+      "reference": "FME Support Center",
+      "environments": [
+        {
+          "env": "ST",
+          "version": "FME Flow 2023.2.1 Build 23774-win64"
+        },
+        {
+          "env": "SIT2",
+          "version": "FME Flow 2023.2.1 Build 23774-win64"
+        },
+        {
+          "env": "SIT3",
+          "version": "FME Flow 2023.2.1 Build 23774-win64"
+        },
+        {
+          "env": "PROD",
+          "version": "FME Flow 2023.2.1 Build 23774-win64"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 6,
+        "highestCvssScore": 9.6,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2022-38339",
+            "source": "nvd",
+            "description": "Safe Software FME Server v2021.2.5, v2022.0.0.2 and below contains a cross-site scripting (XSS) vulnerability which allows attackers to execute arbitrary web scripts or HTML via a crafted payload injected into the login page.",
+            "cvssScore": 9.6,
+            "cvssSeverity": "CRITICAL",
+            "published": "2022-09-19T22:15:11.407",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00617,
+              "percentile": 0.51168
+            }
+          },
+          {
+            "id": "CVE-2022-38340",
+            "source": "nvd",
+            "description": "Safe Software FME Server v2021.2.5, v2022.0.0.2 and below was discovered to contain a Path Traversal vulnerability via the component fmedataupload.",
+            "cvssScore": 9.1,
+            "cvssSeverity": "CRITICAL",
+            "published": "2022-09-20T18:15:10.310",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01514,
+              "percentile": 0.75657
+            }
+          },
+          {
+            "id": "CVE-2018-20402",
+            "source": "nvd",
+            "description": "Safe Software FME Server through 2018.1 creates and enables three additional accounts in addition to the initial administrator account. The passwords to the three accounts are the same as the usernames, which are guest, user, and author. Logging in with these accounts will grant any user the default privilege roles that were also created for each of the accounts.",
+            "cvssScore": 8.8,
+            "cvssSeverity": "HIGH",
+            "published": "2018-12-23T21:29:01.623",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01035,
+              "percentile": 0.65309
+            }
+          },
+          {
+            "id": "CVE-2022-38342",
+            "source": "nvd",
+            "description": "Safe Software FME Server v2021.2.5, v2022.0.0.2 and below was discovered to contain a XML External Entity (XXE) vulnerability which allows authenticated attackers to perform data exfiltration or Server-Side Request Forgery (SSRF) attacks.",
+            "cvssScore": 8.5,
+            "cvssSeverity": "HIGH",
+            "published": "2022-09-13T20:15:09.833",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00647,
+              "percentile": 0.5261
+            }
+          },
+          {
+            "id": "CVE-2023-35801",
+            "source": "nvd",
+            "description": "A directory traversal vulnerability in Safe Software FME Server before 2022.2.5 allows an attacker to bypass validation when editing a network-based resource connection, resulting in the unauthorized reading and writing of arbitrary files. Successful exploitation requires an attacker to have access to a user account with write privileges. FME Flow 2023.0 is also a fixed version.",
+            "cvssScore": 8.1,
+            "cvssSeverity": "HIGH",
+            "published": "2023-06-23T06:15:11.767",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01477,
+              "percentile": 0.7504
+            }
+          },
+          {
+            "id": "CVE-2022-38341",
+            "source": "nvd",
+            "description": "Safe Software FME Server v2021.2.5 and below does not employ server-side validation.",
+            "cvssScore": 7.1,
+            "cvssSeverity": "HIGH",
+            "published": "2022-09-19T14:15:11.110",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.0066,
+              "percentile": 0.53178
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:keyword",
+          "websearch:skipped",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": true,
+        "scanNote": "FME/Safe Software rarely appears in NVD - may need vendor security bulletins instead",
+        "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
+        "lastScanned": "2026-12-11T12:53:37.107Z"
+      }
+    },
+    {
+      "id": "axway",
+      "name": "Axway Secure Transport",
+      "eolDate": "2027-02-27",
+      "reference": "https://support.axway.com/en/products/view/id/86",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "5.5 20240725"
+        },
+        {
+          "env": "ST",
+          "version": "5.5 20240725"
+        },
+        {
+          "env": "SIT2",
+          "version": "5.5 20240725"
+        },
+        {
+          "env": "SIT3",
+          "version": "5.5 20240125"
+        },
+        {
+          "env": "PROD",
+          "version": "5.5 20240125"
+        }
+      ],
+      "confidence": "medium",
+      "needsReview": true,
+      "reviewNote": "Two build dates (20240725 / 20240125) appear - unclear which environments map to which build",
+      "scan": {
+        "vulnerabilityStatus": "clear",
+        "vulnerabilityCount": 0,
+        "highestCvssScore": null,
+        "hasKnownExploited": false,
+        "findings": [],
+        "sourcesAttempted": [
+          "nvd:keyword",
+          "websearch:skipped",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
+        "lastScanned": "2026-12-11T12:53:43.892Z"
+      }
+    },
+    {
+      "id": "amq",
+      "name": "Red Hat AMQ",
+      "eolDate": "2027-06-30",
+      "reference": "Red Hat Application Services Product Update and Support Policy",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "7.12.1"
+        },
+        {
+          "env": "ST",
+          "version": "7.12.1"
+        },
+        {
+          "env": "SIT2",
+          "version": "7.12.1"
+        },
+        {
+          "env": "SIT3",
+          "version": "7.12.1"
+        },
+        {
+          "env": "PROD",
+          "version": "7.12.1"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "high",
+        "vulnerabilityCount": 24,
+        "highestCvssScore": 8.8,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2015-5182",
+            "source": "nvd",
+            "description": "Cross-site request forgery (CSRF) vulnerability in the jolokia API in A-MQ.",
+            "cvssScore": 8.8,
+            "cvssSeverity": "HIGH",
+            "published": "2017-09-25T21:29:00.367",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00628,
+              "percentile": 0.51731
+            }
+          },
+          {
+            "id": "CVE-2022-1278",
+            "source": "nvd",
+            "description": "A flaw was found in WildFly, where an attacker can see deployment names, endpoints, and any other data the trace payload may contain.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2022-09-13T14:15:08.620",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00906,
+              "percentile": 0.61412
+            }
+          },
+          {
+            "id": "CVE-2026-147406",
+            "source": "redhat",
+            "description": "io.netty/netty-transport-classes-kqueue: Netty kqueue transport leaks channels/file descriptors on TCP RST after half-close (ALLOW_HALF_CLOSURE)",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00596,
+              "percentile": 0.50111
+            }
+          },
+          {
+            "id": "CVE-2026-147419",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-http: Netty: HTTP request-line injection of control characters (HTAB, NUL, VT, FF, DEL) via HttpUtil.isEncodingSafeStartLineToken (incomplete fix of CVE-2025-67735)",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.0046,
+              "percentile": 0.41585
+            }
+          },
+          {
+            "id": "CVE-2026-147420",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-http: Netty: HTTP request smuggling in netty-codec-http: the body of a request rejected via Expect is re-parsed as a new request",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00518,
+              "percentile": 0.45655
+            }
+          },
+          {
+            "id": "CVE-2026-147423",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-http2: Netty: HTTP/2 header name used as a format string in HpackDecoder allows CPU and memory amplification",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00716,
+              "percentile": 0.55391
+            }
+          },
+          {
+            "id": "CVE-2026-147425",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-mqtt: Netty MQTT codec uses attacker-declared Remaining Length as ArrayList capacity in SUBACK/UNSUBACK, enabling heap-exhaustion DoS",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00596,
+              "percentile": 0.50111
+            }
+          },
+          {
+            "id": "CVE-2026-147431",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-http2: Netty: HTTP/2 :authority userinfo is forwarded as HTTP/1 Host during downgrade",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00451,
+              "percentile": 0.409
+            }
+          },
+          {
+            "id": "CVE-2026-145650",
+            "source": "redhat",
+            "description": "pnpm: pnpm from 12.0.0 before 12.10.0 Path Traversal via Global Virtual Store Version",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-06T00:16:47Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01372,
+              "percentile": 0.73201
+            }
+          },
+          {
+            "id": "CVE-2026-139849",
+            "source": "redhat",
+            "description": "undici: undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-05T09:54:39Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00317,
+              "percentile": 0.26465
+            }
+          },
+          {
+            "id": "CVE-2026-138000",
+            "source": "redhat",
+            "description": "undici: undici: Denial of Service via unhandled exception during request retry handling",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-05T09:51:41Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00646,
+              "percentile": 0.52566
+            }
+          },
+          {
+            "id": "CVE-2026-142456",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-haproxy: Netty: nested HAProxy SSL TLVs re-encode with inconsistent PROXY v2 length (TLV injection/desync)",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-02T16:50:01Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00929,
+              "percentile": 0.62095
+            }
+          },
+          {
+            "id": "CVE-2020-14297",
+            "source": "nvd",
+            "description": "A flaw was discovered in Wildfly's EJB Client as shipped with Red Hat JBoss EAP 7, where some specific EJB transaction objects may get accumulated over the time and can cause services to slow down and eventaully unavailable. An attacker can take advantage and cause denial of service attack and make services unavailable.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2020-07-24T16:15:11.803",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01203,
+              "percentile": 0.69573
+            }
+          },
+          {
+            "id": "CVE-2020-14307",
+            "source": "nvd",
+            "description": "A vulnerability was found in Wildfly's Enterprise Java Beans (EJB) versions shipped with Red Hat JBoss EAP 7, where SessionOpenInvocations are never removed from the remote InvocationTracker after a response is received in the EJB Client, as well as the server. This flaw allows an attacker to craft a denial of service attack to make the service unavailable.",
+            "cvssScore": 6.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2020-07-24T16:15:11.897",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01203,
+              "percentile": 0.69573
+            }
+          },
+          {
+            "id": "CVE-2026-147402",
+            "source": "redhat",
+            "description": "io.netty/netty-codec-haproxy: Netty: HAProxy PROXY V1 header injection via IPv6 zone id (incomplete fix of CVE-2026-59919)",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00234,
+              "percentile": 0.15158
+            }
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:7.12.1",
+          "redhat",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:51.092Z"
+      }
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "eolDate": "2026-11-30",
+      "reference": "Supported platforms",
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "7.4.7"
+        },
+        {
+          "env": "ST",
+          "version": "7.4.7"
+        },
+        {
+          "env": "SIT2",
+          "version": "7.4.7"
+        },
+        {
+          "env": "SIT3",
+          "version": "7.4.7"
+        },
+        {
+          "env": "PROD",
+          "version": "7.4.7"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 118,
+        "highestCvssScore": 10,
+        "hasKnownExploited": true,
+        "findings": [
+          {
+            "id": "CVE-2022-0543",
+            "source": "nvd",
+            "description": "It was discovered, that redis, a persistent key-value database, due to a packaging issue, is prone to a (Debian-specific) Lua sandbox escape, which could result in remote code execution.",
+            "cvssScore": 10,
+            "cvssSeverity": "CRITICAL",
+            "published": "2022-02-18T20:15:17.583",
+            "knownExploited": true,
+            "epss": {
+              "epssScore": 0.97043,
+              "percentile": 0.9989
+            }
+          },
+          {
+            "id": "CVE-2022-33105",
+            "source": "nvd",
+            "description": "Redis v7.0 was discovered to contain a memory leak via the component streamGetEdgeID.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2022-06-23T17:15:14.747",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03094,
+              "percentile": 0.88292
+            }
+          },
+          {
+            "id": "CVE-2023-31655",
+            "source": "nvd",
+            "description": "redis v7.0.10 was discovered to contain a segmentation violation. This vulnerability allows attackers to cause a Denial of Service (DoS) via unspecified vectors.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2023-05-18T20:15:09.407",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01028,
+              "percentile": 0.651
+            }
+          },
+          {
+            "id": "CVE-2024-31449",
+            "source": "nvd",
+            "description": "Redis is an open source, in-memory database that persists on disk. An authenticated user may use a specially crafted Lua script to trigger a stack buffer overflow in the bit library, which may potentially lead to remote code execution. The problem exists in all versions of Redis with Lua scripting. This problem has been fixed in Redis versions 6.2.16, 7.2.6, and 7.4.1. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+            "cvssScore": 7,
+            "cvssSeverity": "HIGH",
+            "published": "2024-10-07T20:15:05.507",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04918,
+              "percentile": 0.92445
+            }
+          },
+          {
+            "id": "CVE-2022-3734",
+            "source": "nvd",
+            "description": "A vulnerability was found in a port or fork of Redis. It has been declared as critical. This vulnerability affects unknown code in the library C:/Program Files/Redis/dbghelp.dll. The manipulation leads to uncontrolled search path. The attack can be initiated remotely. The exploit has been disclosed to the public and may be used. The real existence of this vulnerability is still doubted at the moment. The identifier of this vulnerability is VDB-212416. NOTE: The official Redis release is not affected. This issue might affect an unofficial fork or port on Windows only.",
+            "cvssScore": 6.3,
+            "cvssSeverity": "MEDIUM",
+            "published": "2022-10-28T08:15:14.640",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00857,
+              "percentile": 0.59977
+            }
+          },
+          {
+            "id": "CVE-2024-31228",
+            "source": "nvd",
+            "description": "Redis is an open source, in-memory database that persists on disk. Authenticated users can trigger a denial-of-service by using specially crafted, long string match patterns on supported commands such as `KEYS`, `SCAN`, `PSUBSCRIBE`, `FUNCTION LIST`, `COMMAND LIST` and ACL definitions. Matching of extremely long patterns may result in unbounded recursion, leading to stack overflow and process crash. This problem has been fixed in Redis versions 6.2.16, 7.2.6, and 7.4.1. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+            "cvssScore": 5.5,
+            "cvssSeverity": "MEDIUM",
+            "published": "2024-10-07T20:15:05.277",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01011,
+              "percentile": 0.64643
+            }
+          },
+          {
+            "id": "CVE-2024-31227",
+            "source": "nvd",
+            "description": "Redis is an open source, in-memory database that persists on disk. An authenticated with sufficient privileges may create a malformed ACL selector which, when accessed, triggers a server panic and subsequent denial of service. The problem exists in Redis 7 prior to versions 7.2.6 and 7.4.1. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+            "cvssScore": 4.4,
+            "cvssSeverity": "MEDIUM",
+            "published": "2024-10-07T20:15:05.050",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00398,
+              "percentile": 0.36071
+            }
+          },
+          {
+            "id": "CVE-2022-24735",
+            "source": "nvd",
+            "description": "Redis is an in-memory database that persists on disk. By exploiting weaknesses in the Lua script execution environment, an attacker with access to Redis prior to version 7.0.0 or 6.2.7 can inject Lua code that will execute with the (potentially higher) privileges of another Redis user. The Lua script execution environment in Redis provides some measures that prevent a script from creating side effects that persist and can affect the execution of the same, or different script, at a later time. Several weaknesses of these measures have been publicly known for a long time, but they had no security impact as the Redis security model did not endorse the concept of users or privileges. With the introduction of ACLs in Redis 6.0, these weaknesses can be exploited by a less privileged users to inject Lua code that will execute at a later time, when a privileged user executes a Lua script. The problem is fixed in Redis versions 7.0.0 and 6.2.7. An additional workaround to mitigate this problem without patching the redis-server executable, if Lua scripting is not being used, is to block access to `SCRIPT LOAD` and `EVAL` commands using ACL rules.",
+            "cvssScore": 3.9,
+            "cvssSeverity": "LOW",
+            "published": "2022-04-27T20:15:09.730",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.02246,
+              "percentile": 0.83666
+            }
+          },
+          {
+            "id": "CVE-2023-45145",
+            "source": "nvd",
+            "description": "Redis is an in-memory database that persists on disk. On startup, Redis begins listening on a Unix socket before adjusting its permissions to the user-provided configuration. If a permissive umask(2) is used, this creates a race condition that enables, during a short period of time, another process to establish an otherwise unauthorized connection. This problem has existed since Redis 2.6.0-RC1. This issue has been addressed in Redis versions 7.2.2, 7.0.14 and 6.2.14. Users are advised to upgrade. For users unable to upgrade, it is possible to work around the problem by disabling Unix sockets, starting Redis with a restrictive umask, or storing the Unix socket file in a protected directory.",
+            "cvssScore": 3.6,
+            "cvssSeverity": "LOW",
+            "published": "2023-10-18T21:15:09.560",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00438,
+              "percentile": 0.39764
+            }
+          },
+          {
+            "id": "CVE-2022-24736",
+            "source": "nvd",
+            "description": "Redis is an in-memory database that persists on disk. Prior to versions 6.2.7 and 7.0.0, an attacker attempting to load a specially crafted Lua script can cause NULL pointer dereference which will result with a crash of the redis-server process. The problem is fixed in Redis versions 7.0.0 and 6.2.7. An additional workaround to mitigate this problem without patching the redis-server executable, if Lua scripting is not being used, is to block access to `SCRIPT LOAD` and `EVAL` commands using ACL rules.",
+            "cvssScore": 3.3,
+            "cvssSeverity": "LOW",
+            "published": "2022-04-27T20:15:09.857",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01498,
+              "percentile": 0.75388
+            }
+          },
+          {
+            "id": "CVE-2023-41053",
+            "source": "nvd",
+            "description": "Redis is an in-memory database that persists on disk. Redis does not correctly identify keys accessed by `SORT_RO` and as a result may grant users executing this command access to keys that are not explicitly authorized by the ACL configuration. The problem exists in Redis 7.0 or newer and has been fixed in Redis 7.0.13 and 7.2.1. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+            "cvssScore": 3.3,
+            "cvssSeverity": "LOW",
+            "published": "2023-09-06T21:15:14.137",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00325,
+              "percentile": 0.27411
+            }
+          },
+          {
+            "id": "DEBIAN-CVE-2013-0178",
+            "source": "osv",
+            "description": "Insecure temporary file vulnerability in Redis before 2.6 related to /tmp/redis-%p.vm.",
+            "cvssScore": null,
+            "cvssSeverity": null,
+            "published": "2019-11-01T19:15:10.777Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "DEBIAN-CVE-2013-0180",
+            "source": "osv",
+            "description": "Insecure temporary file vulnerability in Redis 2.6 related to /tmp/redis.ds.",
+            "cvssScore": null,
+            "cvssSeverity": null,
+            "published": "2019-11-01T19:15:10.837Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "DEBIAN-CVE-2013-7458",
+            "source": "osv",
+            "description": "linenoise, as used in Redis before 3.2.3, uses world-readable permissions for .rediscli_history, which allows local users to obtain sensitive information by reading the file.",
+            "cvssScore": null,
+            "cvssSeverity": null,
+            "published": "2016-08-10T14:59:00.143Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "DEBIAN-CVE-2015-4335",
+            "source": "osv",
+            "description": "Redis before 2.8.21 and 3.x before 3.0.2 allows remote attackers to execute arbitrary Lua bytecode via the eval command.",
+            "cvssScore": null,
+            "cvssSeverity": null,
+            "published": "2015-06-09T14:59:07.850Z",
+            "knownExploited": false,
+            "epss": null
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:7.4.7",
+          "osv",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:53:58.716Z"
+      }
+    },
+    {
+      "id": "camel",
+      "name": "Red Hat build of Apache Camel",
+      "eolDate": "2028-10-30",
+      "reference": null,
+      "environments": [
+        {
+          "env": "DEV",
+          "version": "4.4"
+        },
+        {
+          "env": "ST",
+          "version": "4.4"
+        },
+        {
+          "env": "SIT2",
+          "version": "4.4"
+        },
+        {
+          "env": "SIT3",
+          "version": "4.4"
+        },
+        {
+          "env": "PROD",
+          "version": "4.4"
+        }
+      ],
+      "confidence": "high",
+      "needsReview": false,
+      "scan": {
+        "vulnerabilityStatus": "critical",
+        "vulnerabilityCount": 51,
+        "highestCvssScore": 9.8,
+        "hasKnownExploited": false,
+        "findings": [
+          {
+            "id": "CVE-2015-5344",
+            "source": "nvd",
+            "description": "The camel-xstream component in Apache Camel before 2.15.5 and 2.16.x before 2.16.1 allow remote attackers to execute arbitrary commands via a crafted serialized Java object in an HTTP request.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2016-02-03T18:59:00.117",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.0712,
+              "percentile": 0.9448
+            }
+          },
+          {
+            "id": "CVE-2016-8749",
+            "source": "nvd",
+            "description": "Apache Camel's Jackson and JacksonXML unmarshalling operation are vulnerable to Remote Code Execution attacks.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2017-03-28T18:59:00.143",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.10604,
+              "percentile": 0.95968
+            }
+          },
+          {
+            "id": "CVE-2017-12634",
+            "source": "nvd",
+            "description": "The camel-castor component in Apache Camel 2.x before 2.19.4 and 2.20.x before 2.20.1 is vulnerable to Java object de-serialisation vulnerability. De-serializing untrusted data can lead to security flaws.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2017-11-15T15:29:00.257",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.07194,
+              "percentile": 0.94531
+            }
+          },
+          {
+            "id": "CVE-2018-8027",
+            "source": "nvd",
+            "description": "Apache Camel 2.20.0 to 2.20.3 and 2.21.0 Core is vulnerable to XXE in XSD validation processor.",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2018-07-31T13:29:00.857",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.05255,
+              "percentile": 0.92853
+            }
+          },
+          {
+            "id": "CVE-2024-23114",
+            "source": "nvd",
+            "description": "Deserialization of Untrusted Data vulnerability in Apache Camel CassandraQL Component AggregationRepository which is vulnerable to unsafe deserialization. Under specific conditions it is possible to deserialize malicious payload.This issue affects Apache Camel: from 3.0.0 before 3.21.4, from 3.22.0 before 3.22.1, from 4.0.0 before 4.0.4, from 4.1.0 before 4.4.0.\n\nUsers are recommended to upgrade to version 4.4.0, which fixes the issue. If users are on the 4.0.x LTS releases stream, then they are suggested to upgrade to 4.0.4. If users are on 3.x, they are suggested to move to 3.21.4 or 3.22.1\n\n",
+            "cvssScore": 9.8,
+            "cvssSeverity": "CRITICAL",
+            "published": "2024-02-20T15:15:10.333",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01273,
+              "percentile": 0.71191
+            }
+          },
+          {
+            "id": "GHSA-8vfm-4388-6rpc",
+            "source": "osv",
+            "description": "Apache is vulnerable to XXE in XSD validation processor",
+            "cvssScore": 9.5,
+            "cvssSeverity": null,
+            "published": "2018-10-16T23:06:25Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2015-5348",
+            "source": "nvd",
+            "description": "Apache Camel 2.6.x through 2.14.x, 2.15.x before 2.15.5, and 2.16.x before 2.16.1, when using (1) camel-jetty or (2) camel-servlet as a consumer in Camel routes, allow remote attackers to execute arbitrary commands via a crafted serialized Java object in an HTTP request.",
+            "cvssScore": 8.1,
+            "cvssSeverity": "HIGH",
+            "published": "2016-04-15T15:59:00.110",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.06365,
+              "percentile": 0.9391
+            }
+          },
+          {
+            "id": "CVE-2020-5529",
+            "source": "nvd",
+            "description": "HtmlUnit prior to 2.37.0 contains code execution vulnerabilities. HtmlUnit initializes Rhino engine improperly, hence a malicious JavScript code can execute arbitrary Java code on the application. Moreover, when embedded in Android application, Android-specific initialization of Rhino engine is done in an improper way, hence a malicious JavaScript code can execute arbitrary Java code on the application.",
+            "cvssScore": 8.1,
+            "cvssSeverity": "HIGH",
+            "published": "2020-02-11T12:15:21.210",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.04719,
+              "percentile": 0.92177
+            }
+          },
+          {
+            "id": "CVE-2024-22369",
+            "source": "nvd",
+            "description": "Deserialization of Untrusted Data vulnerability in Apache Camel SQL ComponentThis issue affects Apache Camel: from 3.0.0 before 3.21.4, from 3.22.0 before 3.22.1, from 4.0.0 before 4.0.4, from 4.1.0 before 4.4.0.\n\nUsers are recommended to upgrade to version 4.4.0, which fixes the issue. If users are on the 4.0.x LTS releases stream, then they are suggested to upgrade to 4.0.4. If users are on 3.x, they are suggested to move to 3.21.4 or 3.22.1\n\n",
+            "cvssScore": 7.8,
+            "cvssSeverity": "HIGH",
+            "published": "2024-02-20T15:15:10.113",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00749,
+              "percentile": 0.56555
+            }
+          },
+          {
+            "id": "CVE-2026-40048",
+            "source": "nvd",
+            "description": "The Camel-PQC FileBasedKeyLifecycleManager class deserializes the contents of `<keyId>.key` files in the configured key directory using java.io.ObjectInputStream without applying any ObjectInputFilter or class-loading restrictions. The cast to `java.security.KeyPair` is evaluated only after `readObject()` has already returned, so any `readObject()` side effects in the deserialized object run before the type check. An attacker who can write to the key directory used by a Camel application — for example through a path traversal into the directory, misconfigured filesystem permissions on the volume where keys are stored, a compromised key provisioning pipeline, or a symlink attack — can place a crafted serialized Java object that, when deserialized during normal key lifecycle operations, results in arbitrary code execution in the context of the application.\n\nThis issue affects Apache Camel: from 4.19.0 before 4.20.0, from 4.18.0 before 4.18.2.\n\nUsers are recommended to upgrade to version 4.20.0, which fixes the issue by replacing java.io.ObjectInputStream-based key and metadata storage with standard PKCS#8 (private key) / X.509 SubjectPublicKeyInfo (public key) Base64 JSON encoding. For users on the 4.18.x LTS releases stream, upgrade to 4.18.2.",
+            "cvssScore": 7.8,
+            "cvssSeverity": "HIGH",
+            "published": "2026-04-27T09:16:01.287",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00332,
+              "percentile": 0.28273
+            }
+          },
+          {
+            "id": "CVE-2014-0002",
+            "source": "nvd",
+            "description": "The XSLT component in Apache Camel before 2.11.4 and 2.12.x before 2.12.3 allows remote attackers to read arbitrary files and possibly have other unspecified impact via an XML document containing an external entity declaration in conjunction with an entity reference, related to an XML External Entity (XXE) issue.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2014-03-21T04:38:59.027",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.27389,
+              "percentile": 0.98133
+            }
+          },
+          {
+            "id": "CVE-2014-0003",
+            "source": "nvd",
+            "description": "The XSLT component in Apache Camel 2.11.x before 2.11.4, 2.12.x before 2.12.3, and possibly earlier versions allows remote attackers to execute arbitrary Java methods via a crafted message.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2014-03-21T04:38:59.057",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.07492,
+              "percentile": 0.947
+            }
+          },
+          {
+            "id": "CVE-2019-0194",
+            "source": "nvd",
+            "description": "Apache Camel's File is vulnerable to directory traversal. Camel 2.21.0 to 2.21.3, 2.22.0 to 2.22.2, 2.23.0 and the unsupported Camel 2.x (2.19 and earlier) versions may be also affected.",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2019-04-30T22:29:00.607",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.08482,
+              "percentile": 0.95225
+            }
+          },
+          {
+            "id": "CVE-2020-11994",
+            "source": "nvd",
+            "description": "Server-Side Template Injection and arbitrary file disclosure on Camel templating components",
+            "cvssScore": 7.5,
+            "cvssSeverity": "HIGH",
+            "published": "2020-07-08T16:15:11.010",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.03833,
+              "percentile": 0.90536
+            }
+          },
+          {
+            "id": "GHSA-2fw5-rvf2-jq56",
+            "source": "osv",
+            "description": "Apache Camel's XSLT component allows remote attackers to read arbitrary files",
+            "cvssScore": 7.5,
+            "cvssSeverity": null,
+            "published": "2018-10-16T23:13:26Z",
+            "knownExploited": false,
+            "epss": null
+          }
+        ],
+        "sourcesAttempted": [
+          "nvd:cpe:4.4",
+          "osv",
+          "redhat",
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:54:06.445Z"
+      },
+      "reviewNote": null
+    },
+    {
+      "id": "mulesoft",
+      "name": "Mulesoft",
+      "eolDate": "2028-02-25",
+      "reference": "",
+      "environments": [
+        {
+          "env": "PROD",
+          "version": "4.9"
+        }
+      ],
+      "needsReview": false,
+      "confidence": "user-entered",
+      "scan": {
+        "vulnerabilityStatus": "clear",
+        "vulnerabilityCount": 0,
+        "highestCvssScore": null,
+        "hasKnownExploited": false,
+        "findings": [],
+        "sourcesAttempted": [
+          "kev",
+          "epss"
+        ],
+        "scanNeedsMapping": false,
+        "scanNote": null,
+        "webSearchNote": null,
+        "lastScanned": "2026-12-11T12:54:06.445Z"
+      }
+    }
+  ],
+  "metadata": {
+    "sourceDocument": "Software End of Life Tracker",
+    "extractedAt": "2026-08-04",
+    "extractionMethod": "manual-reconstruction-from-jumbled-pdf-text",
+    "itemsNeedingReview": 5,
+    "lastFullScan": "2026-12-11T12:54:06.445Z",
+    "lastVersionReconciliation": "2026-08-04",
+    "reconciliationNote": "Versions reconciled against source PDF (IMS-Software End of Life Tracker-140526-011406.pdf) using pdfplumber table extraction, replacing the earlier jumbled-text reconstruction. EOL dates cross-checked against the PDF's task-list table on 2026-08-04: corrected NeoDPS (2025-11-02 -> 2025-11-01) and Elasticsearch (2026-04-08 -> 2026-04-30)."
+  }
+}
