@@ -44,7 +44,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Appears to be an internal/custom application - no public CVE source likely applies. Confirm before relying on scan results.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-15T17:41:59.981Z"
+        "lastScanned": "2026-12-16T10:37:30.776Z"
       }
     },
     {
@@ -279,7 +279,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:13.547Z"
+        "lastScanned": "2026-12-16T10:37:44.526Z"
       }
     },
     {
@@ -517,7 +517,7 @@
         "scanNeedsMapping": true,
         "scanNote": "No confirmed version for this APIM instance - structured scan skipped pending manual version entry. See needsReview in inventory.json.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-15T17:42:13.861Z"
+        "lastScanned": "2026-12-16T10:37:44.820Z"
       }
     },
     {
@@ -635,7 +635,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Version 2.15 in inventory.json is flagged as a likely source-data copy/paste error (shares OpenShift's reference text) - verify against Confluence before trusting scan results.",
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:20.600Z"
+        "lastScanned": "2026-12-16T10:37:51.881Z"
       }
     },
     {
@@ -744,6 +744,20 @@
             }
           },
           {
+            "id": "CVE-2026-151973",
+            "source": "redhat",
+            "description": "net-snmp: net-snmp: Arbitrary command execution via missing access control in snmpd",
+            "severity": "critical",
+            "cvssScore": 9.5,
+            "cvssSeverity": "CRITICAL",
+            "published": "2026-12-14T22:23:42Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.01187,
+              "percentile": 0.69349
+            }
+          },
+          {
             "id": "CVE-2018-10843",
             "source": "nvd",
             "description": "source-to-image component of Openshift Container Platform before versions atomic-openshift 3.7.53, atomic-openshift 3.9.31 is vulnerable to a privilege escalation which allows the assemble script to run as the root user in a non-privileged container. An attacker can use this flaw to open network connections, and possibly other actions, on the host which are normally only available to a root user.",
@@ -809,6 +823,31 @@
             }
           },
           {
+            "id": "CVE-2026-150246",
+            "source": "redhat",
+            "description": "shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-15T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-151974",
+            "source": "redhat",
+            "description": "net-snmp: net-snmp: arbitrary command execution via improper SNMP write authorization",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-14T22:23:40Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00681,
+              "percentile": 0.54093
+            }
+          },
+          {
             "id": "CVE-2026-151515",
             "source": "redhat",
             "description": "axios: Axios: Denial of service via large numeric array indices in FormData JSON conversion",
@@ -821,48 +860,6 @@
               "epssScore": 0.00488,
               "percentile": 0.43626
             }
-          },
-          {
-            "id": "CVE-2026-150135",
-            "source": "redhat",
-            "description": "sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-11T15:40:18Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.01278,
-              "percentile": 0.71362
-            }
-          },
-          {
-            "id": "CVE-2026-126983",
-            "source": "redhat",
-            "description": "samba: SMB3_11 AES-128-GMAC signing reuses nonces on session binds (multichannel), revealing the GHASH key and allowing forged signatures on all channels of the session",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-11T10:25:37Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00809,
-              "percentile": 0.58562
-            }
-          },
-          {
-            "id": "CVE-2026-120972",
-            "source": "redhat",
-            "description": "samba: SMB reauthentication can change the user of an existing session",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-10T00:00:00Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00938,
-              "percentile": 0.62522
-            }
           }
         ],
         "sourcesAttempted": [
@@ -874,7 +871,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:27.457Z"
+        "lastScanned": "2026-12-16T10:37:59.071Z"
       }
     },
     {
@@ -1108,7 +1105,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:34.127Z"
+        "lastScanned": "2026-12-16T10:38:06.037Z"
       }
     },
     {
@@ -1350,7 +1347,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:40.901Z"
+        "lastScanned": "2026-12-16T10:38:12.960Z"
       }
     },
     {
@@ -1588,7 +1585,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:47.563Z"
+        "lastScanned": "2026-12-16T10:38:19.822Z"
       }
     },
     {
@@ -1613,11 +1610,22 @@
       "confidence": "high",
       "needsReview": false,
       "scan": {
-        "vulnerabilityStatus": "high",
+        "vulnerabilityStatus": "critical",
         "vulnerabilityCount": 24,
-        "highestCvssScore": 7.5,
+        "highestCvssScore": 9.5,
         "hasKnownExploited": false,
         "findings": [
+          {
+            "id": "CVE-2026-127227",
+            "source": "redhat",
+            "description": "keycloak: Account takeover via reusable post-broker login completion state in identity brokering",
+            "severity": "critical",
+            "cvssScore": 9.5,
+            "cvssSeverity": "CRITICAL",
+            "published": "2026-12-15T14:30:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
           {
             "id": "CVE-2017-12159",
             "source": "nvd",
@@ -1632,88 +1640,92 @@
             }
           },
           {
-            "id": "CVE-2026-140242",
+            "id": "CVE-2026-114461",
             "source": "redhat",
-            "description": "tar: node-tar: Denial of Service via non-finite PAX header size",
+            "description": "",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T17:41:28Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00889,
-              "percentile": 0.60992
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-140240",
+            "id": "CVE-2026-112206",
             "source": "redhat",
-            "description": "tar: node-tar: Denial of Service via crafted archive path handling",
+            "description": "keycloak-services: keycloak-services: Unauthenticated heap exhaustion through pushed authorization requests",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T17:28:11Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00866,
-              "percentile": 0.60323
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-140239",
+            "id": "CVE-2026-133222",
             "source": "redhat",
-            "description": "tar: node-tar: Arbitrary file read or write via improper PAX header linkpath validation",
+            "description": "org.keycloak.broker.provider: Link-only IdP bypass via token exchange",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T17:23:34Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00438,
-              "percentile": 0.39776
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-140234",
+            "id": "CVE-2026-133227",
             "source": "redhat",
-            "description": "tar: node-tar: Denial of Service via improper NUL byte handling in archive names",
+            "description": "org.keycloak.services: Password reset and required-action emails delivered to a different domain when the email domain contains a Unicode character that IDNA2003 maps",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T17:09:39Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00701,
-              "percentile": 0.54887
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-140230",
+            "id": "CVE-2026-133434",
             "source": "redhat",
-            "description": "tar: node-tar: Denial of Service via deeply nested symbolic link path",
+            "description": "org.keycloak:keycloak-services: Client registration accepts tokens after revocation",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T16:52:03Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.0081,
-              "percentile": 0.58604
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-140229",
+            "id": "CVE-2026-133431",
             "source": "redhat",
-            "description": "tar: node-tar: Denial of Service via unbounded memory allocation during archive decompression",
+            "description": "org.keycloak:keycloak-services: Impersonation role escalation across realms (CVE-2026-17526 bypass)",
             "severity": "important",
             "cvssScore": 7.5,
             "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-01T16:48:35Z",
+            "published": "2026-12-15T14:30:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.008,
-              "percentile": 0.58262
-            }
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-135100",
+            "source": "redhat",
+            "description": "keycloak-services: keycloak-services: Client registration endpoint allows disabling fine-grained admin permissions",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-15T14:30:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-147410",
+            "source": "redhat",
+            "description": "io.netty/netty-transport-classes-kqueue: Netty: kqueue transport: a connection reset before accept leaks its file descriptor and pauses accepting for 1 s",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
           },
           {
             "id": "CVE-2016-8629",
@@ -1755,74 +1767,26 @@
             }
           },
           {
-            "id": "CVE-2026-151442",
+            "id": "CVE-2026-152760",
             "source": "redhat",
-            "description": "keycloak-services: keycloak-services: Approving or denying a device code makes its actionTokens entry never expire",
+            "description": "org.jgroups:jgroups: jgroups X509Token shared Cipher race, token replay, and case-insensitive secret comparison",
             "severity": "moderate",
             "cvssScore": 5,
             "cvssSeverity": "MODERATE",
-            "published": "2026-12-14T09:19:55Z",
+            "published": "2026-12-15T15:50:00Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.0044,
-              "percentile": 0.39911
-            }
+            "epss": null
           },
           {
-            "id": "CVE-2026-148842",
+            "id": "CVE-2026-152663",
             "source": "redhat",
-            "description": "",
+            "description": "org.jgroups.kubernetes:jgroups-kubernetes: jgroups-kubernetes KUBE_PING insecure TLS fallback",
             "severity": "moderate",
             "cvssScore": 5,
             "cvssSeverity": "MODERATE",
-            "published": "2026-12-09T10:58:49Z",
+            "published": "2026-12-15T13:26:57Z",
             "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00407,
-              "percentile": 0.36899
-            }
-          },
-          {
-            "id": "CVE-2026-148844",
-            "source": "redhat",
-            "description": "keycloak-services: keycloak-services: Refresh token reuse detection bypass via silent re-authorization",
-            "severity": "moderate",
-            "cvssScore": 5,
-            "cvssSeverity": "MODERATE",
-            "published": "2026-12-09T10:52:23Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00589,
-              "percentile": 0.49742
-            }
-          },
-          {
-            "id": "CVE-2026-148848",
-            "source": "redhat",
-            "description": "",
-            "severity": "moderate",
-            "cvssScore": 5,
-            "cvssSeverity": "MODERATE",
-            "published": "2026-12-09T10:41:34Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00303,
-              "percentile": 0.24597
-            }
-          },
-          {
-            "id": "CVE-2026-147578",
-            "source": "redhat",
-            "description": "jboss-vfs: Insecure Temporary Directory Leads to Local Information Disclosure of Deployment Secrets",
-            "severity": "moderate",
-            "cvssScore": 5,
-            "cvssSeverity": "MODERATE",
-            "published": "2026-12-08T17:28:23Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00259,
-              "percentile": 0.18463
-            }
+            "epss": null
           }
         ],
         "sourcesAttempted": [
@@ -1834,7 +1798,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:42:54.703Z"
+        "lastScanned": "2026-12-16T10:38:27.420Z"
       }
     },
     {
@@ -2078,7 +2042,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:43:01.480Z"
+        "lastScanned": "2026-12-16T10:38:34.855Z"
       }
     },
     {
@@ -2200,7 +2164,7 @@
         "scanNeedsMapping": true,
         "scanNote": "FME/Safe Software rarely appears in NVD - may need vendor security bulletins instead",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-15T17:43:08.321Z"
+        "lastScanned": "2026-12-16T10:38:41.741Z"
       }
     },
     {
@@ -2248,7 +2212,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-15T17:43:14.869Z"
+        "lastScanned": "2026-12-16T10:38:48.402Z"
       }
     },
     {
@@ -2341,6 +2305,39 @@
             }
           },
           {
+            "id": "CVE-2026-147407",
+            "source": "redhat",
+            "description": "io.netty/netty-handler: Netty: trustManager(File/InputStream) ignores OpenSSL TRUSTED CERTIFICATE restrictions, so rejected CAs become trust anchors",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-147409",
+            "source": "redhat",
+            "description": "io.netty/netty-buffer: Netty: Race in AdaptivePoolingAllocator can cause a buffer overflow",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
+            "id": "CVE-2026-147410",
+            "source": "redhat",
+            "description": "io.netty/netty-transport-classes-kqueue: Netty: kqueue transport: a connection reset before accept leaks its file descriptor and pauses accepting for 1 s",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
             "id": "CVE-2026-147419",
             "source": "redhat",
             "description": "io.netty/netty-codec-http: Netty: HTTP request-line injection of control characters (HTAB, NUL, VT, FF, DEL) via HttpUtil.isEncodingSafeStartLineToken (incomplete fix of CVE-2025-67735)",
@@ -2383,6 +2380,17 @@
             }
           },
           {
+            "id": "CVE-2026-147424",
+            "source": "redhat",
+            "description": "io.netty/netty-buffer: Netty: Several Unpooled numeric accessors skip the index bounds check, causing out-of-bounds native memory access on direct buffers",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-08T12:00:00Z",
+            "knownExploited": false,
+            "epss": null
+          },
+          {
             "id": "CVE-2026-147425",
             "source": "redhat",
             "description": "io.netty/netty-codec-mqtt: Netty MQTT codec uses attacker-declared Remaining Length as ArrayList capacity in SUBACK/UNSUBACK, enabling heap-exhaustion DoS",
@@ -2394,76 +2402,6 @@
             "epss": {
               "epssScore": 0.00596,
               "percentile": 0.50124
-            }
-          },
-          {
-            "id": "CVE-2026-147431",
-            "source": "redhat",
-            "description": "io.netty/netty-codec-http2: Netty: HTTP/2 :authority userinfo is forwarded as HTTP/1 Host during downgrade",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-08T12:00:00Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00451,
-              "percentile": 0.40859
-            }
-          },
-          {
-            "id": "CVE-2026-145650",
-            "source": "redhat",
-            "description": "pnpm: pnpm from 12.0.0 before 12.10.0 Path Traversal via Global Virtual Store Version",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-06T00:16:47Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.01372,
-              "percentile": 0.73288
-            }
-          },
-          {
-            "id": "CVE-2026-139849",
-            "source": "redhat",
-            "description": "undici: undici: Man-in-the-middle traffic interception via improper TLS configuration handling",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-05T09:54:39Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00317,
-              "percentile": 0.26404
-            }
-          },
-          {
-            "id": "CVE-2026-138000",
-            "source": "redhat",
-            "description": "undici: undici: Denial of Service via unhandled exception during request retry handling",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-05T09:51:41Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00646,
-              "percentile": 0.52567
-            }
-          },
-          {
-            "id": "CVE-2026-142456",
-            "source": "redhat",
-            "description": "io.netty/netty-codec-haproxy: Netty: nested HAProxy SSL TLVs re-encode with inconsistent PROXY v2 length (TLV injection/desync)",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-02T16:50:01Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00929,
-              "percentile": 0.62188
             }
           },
           {
@@ -2491,6 +2429,17 @@
               "epssScore": 0.01203,
               "percentile": 0.69668
             }
+          },
+          {
+            "id": "CVE-2026-152760",
+            "source": "redhat",
+            "description": "org.jgroups:jgroups: jgroups X509Token shared Cipher race, token replay, and case-insensitive secret comparison",
+            "severity": "moderate",
+            "cvssScore": 5,
+            "cvssSeverity": "MODERATE",
+            "published": "2026-12-15T15:50:00Z",
+            "knownExploited": false,
+            "epss": null
           }
         ],
         "sourcesAttempted": [
@@ -2502,7 +2451,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:43:21.850Z"
+        "lastScanned": "2026-12-16T10:38:55.568Z"
       }
     },
     {
@@ -2733,7 +2682,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:43:28.989Z"
+        "lastScanned": "2026-12-16T10:39:03.212Z"
       }
     },
     {
@@ -2971,7 +2920,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:43:36.020Z"
+        "lastScanned": "2026-12-16T10:39:10.894Z"
       },
       "reviewNote": null
     },
@@ -3001,7 +2950,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-15T17:43:36.020Z"
+        "lastScanned": "2026-12-16T10:39:10.895Z"
       }
     }
   ],
@@ -3010,7 +2959,7 @@
     "extractedAt": "2026-08-04",
     "extractionMethod": "manual-reconstruction-from-jumbled-pdf-text",
     "itemsNeedingReview": 5,
-    "lastFullScan": "2026-12-15T17:43:36.020Z",
+    "lastFullScan": "2026-12-16T10:39:10.895Z",
     "lastVersionReconciliation": "2026-08-04",
     "reconciliationNote": "Versions reconciled against source PDF (IMS-Software End of Life Tracker-140526-011406.pdf) using pdfplumber table extraction, replacing the earlier jumbled-text reconstruction. EOL dates cross-checked against the PDF's task-list table on 2026-08-04: corrected NeoDPS (2025-11-02 -> 2025-11-01) and Elasticsearch (2026-04-08 -> 2026-04-30)."
   }
