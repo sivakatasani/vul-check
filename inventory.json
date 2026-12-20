@@ -44,7 +44,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Appears to be an internal/custom application - no public CVE source likely applies. Confirm before relying on scan results.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-19T03:10:16.883Z"
+        "lastScanned": "2026-12-20T02:53:54.579Z"
       }
     },
     {
@@ -84,7 +84,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01791,
-              "percentile": 0.79549
+              "percentile": 0.79564
             }
           },
           {
@@ -97,7 +97,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01085,
-              "percentile": 0.66995
+              "percentile": 0.66993
             }
           },
           {
@@ -110,7 +110,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01272,
-              "percentile": 0.71403
+              "percentile": 0.71419
             }
           },
           {
@@ -123,7 +123,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02754,
-              "percentile": 0.86983
+              "percentile": 0.86994
             }
           },
           {
@@ -136,7 +136,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03937,
-              "percentile": 0.90909
+              "percentile": 0.90917
             }
           },
           {
@@ -149,7 +149,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04754,
-              "percentile": 0.92303
+              "percentile": 0.92312
             }
           },
           {
@@ -162,7 +162,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.14473,
-              "percentile": 0.96803
+              "percentile": 0.96807
             }
           },
           {
@@ -175,7 +175,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02045,
-              "percentile": 0.82213
+              "percentile": 0.82228
             }
           },
           {
@@ -188,7 +188,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00435,
-              "percentile": 0.39442
+              "percentile": 0.39359
             }
           },
           {
@@ -201,7 +201,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02192,
-              "percentile": 0.83418
+              "percentile": 0.83434
             }
           },
           {
@@ -214,7 +214,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01968,
-              "percentile": 0.81503
+              "percentile": 0.81519
             }
           },
           {
@@ -227,7 +227,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03512,
-              "percentile": 0.89794
+              "percentile": 0.89802
             }
           },
           {
@@ -240,7 +240,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02674,
-              "percentile": 0.86582
+              "percentile": 0.86593
             }
           },
           {
@@ -253,7 +253,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02272,
-              "percentile": 0.83998
+              "percentile": 0.84012
             }
           },
           {
@@ -266,7 +266,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00912,
-              "percentile": 0.61835
+              "percentile": 0.61814
             }
           }
         ],
@@ -279,7 +279,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:10:30.535Z"
+        "lastScanned": "2026-12-20T02:54:08.660Z"
       }
     },
     {
@@ -306,7 +306,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:18Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-155650",
@@ -317,7 +320,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:17Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-155651",
@@ -328,7 +334,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:16Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00785,
+              "percentile": 0.57891
+            }
           },
           {
             "id": "CVE-2026-155652",
@@ -339,7 +348,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:15Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-151515",
@@ -352,7 +364,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00592,
-              "percentile": 0.49949
+              "percentile": 0.49871
             }
           },
           {
@@ -366,7 +378,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01302,
-              "percentile": 0.71999
+              "percentile": 0.72016
             }
           },
           {
@@ -380,7 +392,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00935,
-              "percentile": 0.62563
+              "percentile": 0.62548
             }
           },
           {
@@ -394,7 +406,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00921,
-              "percentile": 0.62104
+              "percentile": 0.62085
             }
           },
           {
@@ -408,7 +420,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00831,
-              "percentile": 0.59405
+              "percentile": 0.59373
             }
           },
           {
@@ -422,7 +434,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00806,
-              "percentile": 0.58635
+              "percentile": 0.5859
             }
           },
           {
@@ -436,7 +448,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00818,
-              "percentile": 0.59016
+              "percentile": 0.58973
             }
           },
           {
@@ -450,7 +462,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00994,
-              "percentile": 0.64399
+              "percentile": 0.64393
             }
           },
           {
@@ -464,7 +476,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00836,
-              "percentile": 0.59572
+              "percentile": 0.59542
             }
           },
           {
@@ -478,7 +490,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00715,
-              "percentile": 0.55509
+              "percentile": 0.55452
             }
           },
           {
@@ -491,8 +503,8 @@
             "published": "2026-12-14T14:21:55Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00422,
-              "percentile": 0.38349
+              "epssScore": 0.00594,
+              "percentile": 0.49953
             }
           }
         ],
@@ -505,7 +517,7 @@
         "scanNeedsMapping": true,
         "scanNote": "No confirmed version for this APIM instance - structured scan skipped pending manual version entry. See needsReview in inventory.json.",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-19T03:10:30.881Z"
+        "lastScanned": "2026-12-20T02:54:09.266Z"
       }
     },
     {
@@ -546,7 +558,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00643,
-              "percentile": 0.52522
+              "percentile": 0.52446
             }
           },
           {
@@ -559,7 +571,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.34969,
-              "percentile": 0.98509
+              "percentile": 0.9851
             }
           },
           {
@@ -572,7 +584,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00692,
-              "percentile": 0.5464
+              "percentile": 0.54579
             }
           },
           {
@@ -585,7 +597,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01383,
-              "percentile": 0.73636
+              "percentile": 0.73655
             }
           },
           {
@@ -598,7 +610,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00212,
-              "percentile": 0.11783
+              "percentile": 0.11724
             }
           },
           {
@@ -611,7 +623,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00193,
-              "percentile": 0.09179
+              "percentile": 0.0913
             }
           }
         ],
@@ -623,7 +635,7 @@
         "scanNeedsMapping": true,
         "scanNote": "Version 2.15 in inventory.json is flagged as a likely source-data copy/paste error (shares OpenShift's reference text) - verify against Confluence before trusting scan results.",
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:10:37.704Z"
+        "lastScanned": "2026-12-20T02:54:16.536Z"
       }
     },
     {
@@ -676,7 +688,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.49727,
-              "percentile": 0.98949
+              "percentile": 0.9895
             }
           },
           {
@@ -689,7 +701,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.08357,
-              "percentile": 0.95207
+              "percentile": 0.95212
             }
           },
           {
@@ -702,7 +714,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.37721,
-              "percentile": 0.9861
+              "percentile": 0.98612
             }
           },
           {
@@ -715,7 +727,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04047,
-              "percentile": 0.91131
+              "percentile": 0.9114
             }
           },
           {
@@ -728,7 +740,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04575,
-              "percentile": 0.92055
+              "percentile": 0.92064
             }
           },
           {
@@ -741,7 +753,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01362,
-              "percentile": 0.7325
+              "percentile": 0.73267
             }
           },
           {
@@ -754,7 +766,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.07245,
-              "percentile": 0.94611
+              "percentile": 0.94616
             }
           },
           {
@@ -767,7 +779,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01561,
-              "percentile": 0.76578
+              "percentile": 0.76596
             }
           },
           {
@@ -780,7 +792,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02229,
-              "percentile": 0.83695
+              "percentile": 0.83709
             }
           },
           {
@@ -793,7 +805,21 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.07779,
-              "percentile": 0.94913
+              "percentile": 0.94918
+            }
+          },
+          {
+            "id": "CVE-2026-155333",
+            "source": "redhat",
+            "description": "vim: vim: Arbitrary code execution via crafted directory names during filetype detection",
+            "severity": "important",
+            "cvssScore": 7.5,
+            "cvssSeverity": "IMPORTANT",
+            "published": "2026-12-18T20:23:34Z",
+            "knownExploited": false,
+            "epss": {
+              "epssScore": 0.00299,
+              "percentile": 0.23918
             }
           },
           {
@@ -806,8 +832,8 @@
             "published": "2026-12-17T16:51:03Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00568,
-              "percentile": 0.48628
+              "epssScore": 0.00784,
+              "percentile": 0.57842
             }
           },
           {
@@ -820,8 +846,8 @@
             "published": "2026-12-17T01:25:07Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.002,
-              "percentile": 0.1013
+              "epssScore": 0.0037,
+              "percentile": 0.32642
             }
           },
           {
@@ -834,22 +860,8 @@
             "published": "2026-12-17T01:25:06Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00325,
-              "percentile": 0.2733
-            }
-          },
-          {
-            "id": "CVE-2026-93692",
-            "source": "redhat",
-            "description": "github.com/openshift/installer: Agent Based Installer: Unencrypted Traffic (HTTP) enables host command injection via next-step-runner commands",
-            "severity": "important",
-            "cvssScore": 7.5,
-            "cvssSeverity": "IMPORTANT",
-            "published": "2026-12-16T20:00:00Z",
-            "knownExploited": false,
-            "epss": {
-              "epssScore": 0.00277,
-              "percentile": 0.21159
+              "epssScore": 0.00386,
+              "percentile": 0.34574
             }
           }
         ],
@@ -862,7 +874,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:10:44.764Z"
+        "lastScanned": "2026-12-20T02:54:23.852Z"
       }
     },
     {
@@ -902,7 +914,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01791,
-              "percentile": 0.79549
+              "percentile": 0.79564
             }
           },
           {
@@ -915,7 +927,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01085,
-              "percentile": 0.66995
+              "percentile": 0.66993
             }
           },
           {
@@ -928,7 +940,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01272,
-              "percentile": 0.71403
+              "percentile": 0.71419
             }
           },
           {
@@ -941,7 +953,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02754,
-              "percentile": 0.86983
+              "percentile": 0.86994
             }
           },
           {
@@ -954,7 +966,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03937,
-              "percentile": 0.90909
+              "percentile": 0.90917
             }
           },
           {
@@ -967,7 +979,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04754,
-              "percentile": 0.92303
+              "percentile": 0.92312
             }
           },
           {
@@ -980,7 +992,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.14473,
-              "percentile": 0.96803
+              "percentile": 0.96807
             }
           },
           {
@@ -993,7 +1005,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02045,
-              "percentile": 0.82213
+              "percentile": 0.82228
             }
           },
           {
@@ -1006,7 +1018,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00435,
-              "percentile": 0.39442
+              "percentile": 0.39359
             }
           },
           {
@@ -1019,7 +1031,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02192,
-              "percentile": 0.83418
+              "percentile": 0.83434
             }
           },
           {
@@ -1032,7 +1044,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01968,
-              "percentile": 0.81503
+              "percentile": 0.81519
             }
           },
           {
@@ -1045,7 +1057,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03512,
-              "percentile": 0.89794
+              "percentile": 0.89802
             }
           },
           {
@@ -1058,7 +1070,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02674,
-              "percentile": 0.86582
+              "percentile": 0.86593
             }
           },
           {
@@ -1071,7 +1083,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02272,
-              "percentile": 0.83998
+              "percentile": 0.84012
             }
           },
           {
@@ -1084,7 +1096,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00912,
-              "percentile": 0.61835
+              "percentile": 0.61814
             }
           }
         ],
@@ -1096,7 +1108,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:10:51.511Z"
+        "lastScanned": "2026-12-20T02:54:30.756Z"
       }
     },
     {
@@ -1144,7 +1156,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01791,
-              "percentile": 0.79549
+              "percentile": 0.79564
             }
           },
           {
@@ -1157,7 +1169,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01085,
-              "percentile": 0.66995
+              "percentile": 0.66993
             }
           },
           {
@@ -1170,7 +1182,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01272,
-              "percentile": 0.71403
+              "percentile": 0.71419
             }
           },
           {
@@ -1183,7 +1195,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02754,
-              "percentile": 0.86983
+              "percentile": 0.86994
             }
           },
           {
@@ -1196,7 +1208,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03937,
-              "percentile": 0.90909
+              "percentile": 0.90917
             }
           },
           {
@@ -1209,7 +1221,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04754,
-              "percentile": 0.92303
+              "percentile": 0.92312
             }
           },
           {
@@ -1222,7 +1234,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.14473,
-              "percentile": 0.96803
+              "percentile": 0.96807
             }
           },
           {
@@ -1235,7 +1247,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02045,
-              "percentile": 0.82213
+              "percentile": 0.82228
             }
           },
           {
@@ -1248,7 +1260,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00435,
-              "percentile": 0.39442
+              "percentile": 0.39359
             }
           },
           {
@@ -1261,7 +1273,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02192,
-              "percentile": 0.83418
+              "percentile": 0.83434
             }
           },
           {
@@ -1274,7 +1286,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01968,
-              "percentile": 0.81503
+              "percentile": 0.81519
             }
           },
           {
@@ -1287,7 +1299,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03512,
-              "percentile": 0.89794
+              "percentile": 0.89802
             }
           },
           {
@@ -1300,7 +1312,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02674,
-              "percentile": 0.86582
+              "percentile": 0.86593
             }
           },
           {
@@ -1313,7 +1325,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02272,
-              "percentile": 0.83998
+              "percentile": 0.84012
             }
           },
           {
@@ -1326,7 +1338,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00912,
-              "percentile": 0.61835
+              "percentile": 0.61814
             }
           }
         ],
@@ -1338,7 +1350,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:10:58.333Z"
+        "lastScanned": "2026-12-20T02:54:37.879Z"
       }
     },
     {
@@ -1382,7 +1394,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01791,
-              "percentile": 0.79549
+              "percentile": 0.79564
             }
           },
           {
@@ -1395,7 +1407,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01085,
-              "percentile": 0.66995
+              "percentile": 0.66993
             }
           },
           {
@@ -1408,7 +1420,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01272,
-              "percentile": 0.71403
+              "percentile": 0.71419
             }
           },
           {
@@ -1421,7 +1433,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02754,
-              "percentile": 0.86983
+              "percentile": 0.86994
             }
           },
           {
@@ -1434,7 +1446,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03937,
-              "percentile": 0.90909
+              "percentile": 0.90917
             }
           },
           {
@@ -1447,7 +1459,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04754,
-              "percentile": 0.92303
+              "percentile": 0.92312
             }
           },
           {
@@ -1460,7 +1472,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.14473,
-              "percentile": 0.96803
+              "percentile": 0.96807
             }
           },
           {
@@ -1473,7 +1485,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02045,
-              "percentile": 0.82213
+              "percentile": 0.82228
             }
           },
           {
@@ -1486,7 +1498,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00435,
-              "percentile": 0.39442
+              "percentile": 0.39359
             }
           },
           {
@@ -1499,7 +1511,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02192,
-              "percentile": 0.83418
+              "percentile": 0.83434
             }
           },
           {
@@ -1512,7 +1524,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01968,
-              "percentile": 0.81503
+              "percentile": 0.81519
             }
           },
           {
@@ -1525,7 +1537,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03512,
-              "percentile": 0.89794
+              "percentile": 0.89802
             }
           },
           {
@@ -1538,7 +1550,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02674,
-              "percentile": 0.86582
+              "percentile": 0.86593
             }
           },
           {
@@ -1551,7 +1563,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02272,
-              "percentile": 0.83998
+              "percentile": 0.84012
             }
           },
           {
@@ -1564,7 +1576,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00912,
-              "percentile": 0.61835
+              "percentile": 0.61814
             }
           }
         ],
@@ -1576,7 +1588,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:05.087Z"
+        "lastScanned": "2026-12-20T02:54:44.808Z"
       }
     },
     {
@@ -1617,7 +1629,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01479,
-              "percentile": 0.75287
+              "percentile": 0.75303
             }
           },
           {
@@ -1630,7 +1642,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02711,
-              "percentile": 0.8677
+              "percentile": 0.8678
             }
           },
           {
@@ -1644,7 +1656,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01045,
-              "percentile": 0.65854
+              "percentile": 0.65847
             }
           },
           {
@@ -1658,7 +1670,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01143,
-              "percentile": 0.68369
+              "percentile": 0.68378
             }
           },
           {
@@ -1672,7 +1684,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00949,
-              "percentile": 0.6302
+              "percentile": 0.63007
             }
           },
           {
@@ -1686,7 +1698,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.0101,
-              "percentile": 0.64868
+              "percentile": 0.64863
             }
           },
           {
@@ -1700,7 +1712,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00897,
-              "percentile": 0.61406
+              "percentile": 0.61381
             }
           },
           {
@@ -1714,7 +1726,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00988,
-              "percentile": 0.64216
+              "percentile": 0.64208
             }
           },
           {
@@ -1728,7 +1740,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00988,
-              "percentile": 0.64216
+              "percentile": 0.64209
             }
           },
           {
@@ -1741,7 +1753,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01901,
-              "percentile": 0.80806
+              "percentile": 0.80824
             }
           },
           {
@@ -1754,7 +1766,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01974,
-              "percentile": 0.81563
+              "percentile": 0.8158
             }
           },
           {
@@ -1767,7 +1779,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01021,
-              "percentile": 0.65164
+              "percentile": 0.65158
             }
           },
           {
@@ -1781,7 +1793,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00349,
-              "percentile": 0.30243
+              "percentile": 0.30182
             }
           },
           {
@@ -1795,7 +1807,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00181,
-              "percentile": 0.07751
+              "percentile": 0.07711
             }
           },
           {
@@ -1809,7 +1821,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00755,
-              "percentile": 0.56941
+              "percentile": 0.56889
             }
           }
         ],
@@ -1822,7 +1834,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:12.250Z"
+        "lastScanned": "2026-12-20T02:54:52.001Z"
       }
     },
     {
@@ -1863,7 +1875,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00663,
-              "percentile": 0.53425
+              "percentile": 0.53355
             }
           },
           {
@@ -1876,7 +1888,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00957,
-              "percentile": 0.63249
+              "percentile": 0.63231
             }
           },
           {
@@ -1889,7 +1901,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02289,
-              "percentile": 0.84116
+              "percentile": 0.8413
             }
           },
           {
@@ -1902,7 +1914,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00382,
-              "percentile": 0.34206
+              "percentile": 0.34136
             }
           },
           {
@@ -1915,7 +1927,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00438,
-              "percentile": 0.39724
+              "percentile": 0.39638
             }
           },
           {
@@ -1928,7 +1940,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00393,
-              "percentile": 0.35352
+              "percentile": 0.35281
             }
           },
           {
@@ -1941,7 +1953,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00919,
-              "percentile": 0.62063
+              "percentile": 0.62043
             }
           },
           {
@@ -1953,7 +1965,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:18Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-155650",
@@ -1964,7 +1979,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:17Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-155651",
@@ -1975,7 +1993,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:16Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00785,
+              "percentile": 0.57891
+            }
           },
           {
             "id": "CVE-2026-155652",
@@ -1986,7 +2007,10 @@
             "cvssSeverity": "IMPORTANT",
             "published": "2026-12-18T13:10:15Z",
             "knownExploited": false,
-            "epss": null
+            "epss": {
+              "epssScore": 0.00959,
+              "percentile": 0.63274
+            }
           },
           {
             "id": "CVE-2026-151515",
@@ -1999,7 +2023,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00592,
-              "percentile": 0.49949
+              "percentile": 0.49871
             }
           },
           {
@@ -2013,7 +2037,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01302,
-              "percentile": 0.71999
+              "percentile": 0.72016
             }
           },
           {
@@ -2027,7 +2051,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00935,
-              "percentile": 0.62563
+              "percentile": 0.62548
             }
           },
           {
@@ -2041,7 +2065,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00921,
-              "percentile": 0.62104
+              "percentile": 0.62085
             }
           }
         ],
@@ -2054,7 +2078,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:19.138Z"
+        "lastScanned": "2026-12-20T02:54:59.231Z"
       }
     },
     {
@@ -2098,7 +2122,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00617,
-              "percentile": 0.51214
+              "percentile": 0.51135
             }
           },
           {
@@ -2111,7 +2135,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01514,
-              "percentile": 0.75872
+              "percentile": 0.75889
             }
           },
           {
@@ -2124,7 +2148,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01035,
-              "percentile": 0.65574
+              "percentile": 0.65567
             }
           },
           {
@@ -2137,7 +2161,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00647,
-              "percentile": 0.52691
+              "percentile": 0.52618
             }
           },
           {
@@ -2150,7 +2174,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01477,
-              "percentile": 0.75258
+              "percentile": 0.75274
             }
           },
           {
@@ -2163,7 +2187,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.0066,
-              "percentile": 0.53279
+              "percentile": 0.53209
             }
           }
         ],
@@ -2176,7 +2200,7 @@
         "scanNeedsMapping": true,
         "scanNote": "FME/Safe Software rarely appears in NVD - may need vendor security bulletins instead",
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-19T03:11:25.991Z"
+        "lastScanned": "2026-12-20T02:55:06.006Z"
       }
     },
     {
@@ -2224,7 +2248,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": "Skipped - ANTHROPIC_API_KEY not configured",
-        "lastScanned": "2026-12-19T03:11:32.661Z"
+        "lastScanned": "2026-12-20T02:55:12.671Z"
       }
     },
     {
@@ -2272,7 +2296,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00628,
-              "percentile": 0.51779
+              "percentile": 0.51701
             }
           },
           {
@@ -2285,7 +2309,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00906,
-              "percentile": 0.61662
+              "percentile": 0.61638
             }
           },
           {
@@ -2299,7 +2323,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00592,
-              "percentile": 0.49949
+              "percentile": 0.49871
             }
           },
           {
@@ -2313,7 +2337,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00545,
-              "percentile": 0.47289
+              "percentile": 0.47216
             }
           },
           {
@@ -2327,7 +2351,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00596,
-              "percentile": 0.5016
+              "percentile": 0.50083
             }
           },
           {
@@ -2340,8 +2364,8 @@
             "published": "2026-12-08T12:00:00Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00401,
-              "percentile": 0.36237
+              "epssScore": 0.00459,
+              "percentile": 0.41348
             }
           },
           {
@@ -2355,7 +2379,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00638,
-              "percentile": 0.52264
+              "percentile": 0.52188
             }
           },
           {
@@ -2369,7 +2393,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00724,
-              "percentile": 0.55836
+              "percentile": 0.5578
             }
           },
           {
@@ -2383,7 +2407,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.0046,
-              "percentile": 0.41491
+              "percentile": 0.41406
             }
           },
           {
@@ -2397,7 +2421,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.0056,
-              "percentile": 0.48139
+              "percentile": 0.48066
             }
           },
           {
@@ -2411,7 +2435,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00716,
-              "percentile": 0.55566
+              "percentile": 0.55509
             }
           },
           {
@@ -2424,8 +2448,8 @@
             "published": "2026-12-08T12:00:00Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00791,
-              "percentile": 0.58145
+              "epssScore": 0.00838,
+              "percentile": 0.59576
             }
           },
           {
@@ -2438,7 +2462,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01203,
-              "percentile": 0.69828
+              "percentile": 0.69839
             }
           },
           {
@@ -2451,7 +2475,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01203,
-              "percentile": 0.69828
+              "percentile": 0.69839
             }
           },
           {
@@ -2465,7 +2489,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00349,
-              "percentile": 0.30243
+              "percentile": 0.30182
             }
           }
         ],
@@ -2478,7 +2502,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:39.653Z"
+        "lastScanned": "2026-12-20T02:55:19.845Z"
       }
     },
     {
@@ -2539,7 +2563,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03094,
-              "percentile": 0.88407
+              "percentile": 0.88418
             }
           },
           {
@@ -2552,7 +2576,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01028,
-              "percentile": 0.65364
+              "percentile": 0.65358
             }
           },
           {
@@ -2565,7 +2589,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04918,
-              "percentile": 0.92524
+              "percentile": 0.92533
             }
           },
           {
@@ -2578,7 +2602,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00849,
-              "percentile": 0.59996
+              "percentile": 0.59961
             }
           },
           {
@@ -2591,7 +2615,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01011,
-              "percentile": 0.64911
+              "percentile": 0.64906
             }
           },
           {
@@ -2604,7 +2628,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00398,
-              "percentile": 0.3594
+              "percentile": 0.35862
             }
           },
           {
@@ -2617,7 +2641,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.02246,
-              "percentile": 0.83815
+              "percentile": 0.8383
             }
           },
           {
@@ -2630,7 +2654,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00438,
-              "percentile": 0.39668
+              "percentile": 0.39584
             }
           },
           {
@@ -2643,7 +2667,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01498,
-              "percentile": 0.75603
+              "percentile": 0.75619
             }
           },
           {
@@ -2656,7 +2680,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00325,
-              "percentile": 0.27257
+              "percentile": 0.27188
             }
           },
           {
@@ -2709,7 +2733,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:46.855Z"
+        "lastScanned": "2026-12-20T02:55:27.462Z"
       }
     },
     {
@@ -2757,7 +2781,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.0712,
-              "percentile": 0.94531
+              "percentile": 0.94537
             }
           },
           {
@@ -2770,7 +2794,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.10604,
-              "percentile": 0.96006
+              "percentile": 0.96011
             }
           },
           {
@@ -2783,7 +2807,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.07194,
-              "percentile": 0.94582
+              "percentile": 0.94588
             }
           },
           {
@@ -2796,7 +2820,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.05255,
-              "percentile": 0.92926
+              "percentile": 0.92935
             }
           },
           {
@@ -2809,7 +2833,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.01273,
-              "percentile": 0.71431
+              "percentile": 0.71447
             }
           },
           {
@@ -2832,8 +2856,8 @@
             "published": "2026-12-17T21:53:00Z",
             "knownExploited": false,
             "epss": {
-              "epssScore": 0.00753,
-              "percentile": 0.56875
+              "epssScore": 0.0113,
+              "percentile": 0.68085
             }
           },
           {
@@ -2846,7 +2870,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.06365,
-              "percentile": 0.93967
+              "percentile": 0.93975
             }
           },
           {
@@ -2859,7 +2883,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.04719,
-              "percentile": 0.9226
+              "percentile": 0.92269
             }
           },
           {
@@ -2872,7 +2896,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00749,
-              "percentile": 0.56739
+              "percentile": 0.56689
             }
           },
           {
@@ -2885,7 +2909,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.00332,
-              "percentile": 0.2812
+              "percentile": 0.28053
             }
           },
           {
@@ -2898,7 +2922,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.27389,
-              "percentile": 0.9815
+              "percentile": 0.98153
             }
           },
           {
@@ -2911,7 +2935,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.07492,
-              "percentile": 0.94747
+              "percentile": 0.94756
             }
           },
           {
@@ -2924,7 +2948,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.08482,
-              "percentile": 0.95265
+              "percentile": 0.9527
             }
           },
           {
@@ -2937,7 +2961,7 @@
             "knownExploited": false,
             "epss": {
               "epssScore": 0.03833,
-              "percentile": 0.90634
+              "percentile": 0.90643
             }
           }
         ],
@@ -2951,7 +2975,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:54.293Z"
+        "lastScanned": "2026-12-20T02:55:34.967Z"
       },
       "reviewNote": null
     },
@@ -2981,7 +3005,7 @@
         "scanNeedsMapping": false,
         "scanNote": null,
         "webSearchNote": null,
-        "lastScanned": "2026-12-19T03:11:54.293Z"
+        "lastScanned": "2026-12-20T02:55:34.967Z"
       }
     }
   ],
@@ -2990,7 +3014,7 @@
     "extractedAt": "2026-08-04",
     "extractionMethod": "manual-reconstruction-from-jumbled-pdf-text",
     "itemsNeedingReview": 5,
-    "lastFullScan": "2026-12-19T03:11:54.293Z",
+    "lastFullScan": "2026-12-20T02:55:34.967Z",
     "lastVersionReconciliation": "2026-08-04",
     "reconciliationNote": "Versions reconciled against source PDF (IMS-Software End of Life Tracker-140526-011406.pdf) using pdfplumber table extraction, replacing the earlier jumbled-text reconstruction. EOL dates cross-checked against the PDF's task-list table on 2026-08-04: corrected NeoDPS (2025-11-02 -> 2025-11-01) and Elasticsearch (2026-04-08 -> 2026-04-30)."
   }
